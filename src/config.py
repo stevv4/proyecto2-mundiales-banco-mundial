@@ -35,3 +35,6 @@ DIAS_VIGENCIA_CACHE = 30          # después de esto se intenta descargar de nue
 # Parámetros de red
 TIMEOUT_SEGUNDOS = (5, 30)        # (conectar, leer)
 REINTENTOS_HTTP = 3
+
+# Resultados generados por las piezas 4 y 5.
+CARPETA_SALIDAS = RAIZ / "salidas"

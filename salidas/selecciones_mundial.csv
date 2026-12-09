@@ -1,0 +1,401 @@
+﻿id_torneo,anio,pais_sede,id_seleccion,seleccion,codigo_pais,confederacion,es_sede,fase_alcanzada,orden_fase,es_campeon,partidos,ganados,empatados,perdidos,goles_favor,goles_contra,diferencia_goles,puntos,puntos_por_partido,codigo_banco_mundial,pib_per_capita_usd,anio_dato_pib_per_capita_usd,poblacion_millones,anio_dato_poblacion,calidad_dato_economico,pib_relativo_mundial,nivel_economico_mundial,puntos_por_millon_hab
+WC-1962,1962,Chile,T-09,Brazil,BRA,CONMEBOL,0,Campeón,6,1,6,5,1,0,14,5,9,16,2.667,BRA,250.200572910273,1962,76.865,1962,directo,0.369,Q1 - más bajo,0.208
+WC-1962,1962,Chile,T-21,Czechoslovakia,CSK,UEFA,0,Final,5,0,6,3,1,2,7,7,0,10,1.667,,,,,,estado histórico sin equivalente,,,
+WC-1962,1962,Chile,T-13,Chile,CHL,CONMEBOL,1,Semifinal,4,0,6,4,0,2,10,8,2,12,2.0,CHL,678.584336588862,1962,8.497,1962,directo,1.0,Q2 - medio bajo,1.412
+WC-1962,1962,Chile,T-87,Yugoslavia,YUG,UEFA,0,Semifinal,4,0,6,3,0,3,10,7,3,9,1.5,,,,,,estado histórico sin equivalente,,,
+WC-1962,1962,Chile,T-36,Hungary,HUN,UEFA,0,Cuartos de final,3,0,4,2,1,1,8,3,5,7,1.75,HUN,,,10.061,1962,sin dato en el Banco Mundial,,,0.696
+WC-1962,1962,Chile,T-72,Soviet Union,SUN,UEFA,0,Cuartos de final,3,0,4,2,1,1,9,7,2,7,1.75,,,,,,estado histórico sin equivalente,,,
+WC-1962,1962,Chile,T-86,West Germany,DEU,UEFA,0,Cuartos de final,3,0,4,2,1,1,4,2,2,7,1.75,DEU,1430.52095516263,1962,,,aproximado (solo PIB per cápita),2.108,Q4 - más alto,
+WC-1962,1962,Chile,T-28,England,ENG,UEFA,0,Cuartos de final,3,0,4,1,1,2,5,6,-1,4,1.0,GBR,1525.77585271032,1962,,,aproximado (solo PIB per cápita),2.248,Q4 - más alto,
+WC-1962,1962,Chile,T-03,Argentina,ARG,CONMEBOL,0,Fase de grupos,1,0,3,1,1,1,2,3,-1,4,1.333,ARG,870.217490905403,1962,21.073,1962,directo,1.282,Q3 - medio alto,0.19
+WC-1962,1962,Chile,T-41,Italy,ITA,UEFA,0,Fase de grupos,1,0,3,1,1,1,3,2,1,4,1.333,ITA,1030.15800343763,1962,50.879,1962,directo,1.518,Q3 - medio alto,0.079
+WC-1962,1962,Chile,T-46,Mexico,MEX,CONCACAF,0,Fase de grupos,1,0,3,1,0,2,3,4,-1,3,1.0,MEX,388.456702411498,1962,39.129,1962,directo,0.572,Q1 - más bajo,0.077
+WC-1962,1962,Chile,T-73,Spain,ESP,UEFA,0,Fase de grupos,1,0,3,1,0,2,2,3,-1,3,1.0,ESP,535.391059454488,1962,31.023,1962,directo,0.789,Q2 - medio bajo,0.097
+WC-1962,1962,Chile,T-84,Uruguay,URY,CONMEBOL,0,Fase de grupos,1,0,3,1,0,2,4,6,-2,3,1.0,URY,659.393716891716,1962,2.593,1962,directo,0.972,Q2 - medio bajo,1.157
+WC-1962,1962,Chile,T-10,Bulgaria,BGR,UEFA,0,Fase de grupos,1,0,3,0,1,2,1,7,-6,1,0.333,BGR,,,8.013,1962,sin dato en el Banco Mundial,,,0.125
+WC-1962,1962,Chile,T-16,Colombia,COL,CONMEBOL,0,Fase de grupos,1,0,3,0,1,2,5,11,-6,1,0.333,COL,298.544207818945,1962,16.599,1962,directo,0.44,Q1 - más bajo,0.06
+WC-1962,1962,Chile,T-75,Switzerland,CHE,UEFA,0,Fase de grupos,1,0,3,0,0,3,2,8,-6,0,0.0,CHE,2365.59424572722,1962,5.574,1962,directo,3.486,Q4 - más alto,0.0
+WC-1966,1966,England,T-28,England,ENG,UEFA,1,Campeón,6,1,6,5,1,0,11,3,8,16,2.667,GBR,1986.74715869685,1966,,,aproximado (solo PIB per cápita),2.17,Q4 - más alto,
+WC-1966,1966,England,T-86,West Germany,DEU,UEFA,0,Final,5,0,6,4,1,1,15,6,9,13,2.167,DEU,1870.80540291774,1966,,,aproximado (solo PIB per cápita),2.043,Q3 - medio alto,
+WC-1966,1966,England,T-58,Portugal,PRT,UEFA,0,Semifinal,4,0,6,5,0,1,17,8,9,15,2.5,PRT,601.289222261876,1966,8.931,1966,directo,0.657,Q1 - más bajo,1.68
+WC-1966,1966,England,T-72,Soviet Union,SUN,UEFA,0,Semifinal,4,0,6,4,0,2,10,6,4,12,2.0,,,,,,estado histórico sin equivalente,,,
+WC-1966,1966,England,T-03,Argentina,ARG,CONMEBOL,0,Cuartos de final,3,0,4,2,1,1,4,2,2,7,1.75,ARG,1275.07843418966,1966,22.454,1966,directo,1.393,Q3 - medio alto,0.312
+WC-1966,1966,England,T-36,Hungary,HUN,UEFA,0,Cuartos de final,3,0,4,2,0,2,8,7,1,6,1.5,HUN,476.434350138292,1968,10.179,1966,directo,0.52,Q1 - más bajo,0.589
+WC-1966,1966,England,T-84,Uruguay,URY,CONMEBOL,0,Cuartos de final,3,0,4,1,2,1,2,5,-3,5,1.25,URY,668.17637665776,1966,2.708,1966,directo,0.73,Q2 - medio bajo,1.846
+WC-1966,1966,England,T-51,North Korea,PRK,AFC,0,Cuartos de final,3,0,4,1,1,2,5,9,-4,4,1.0,PRK,,,13.569,1966,sin dato en el Banco Mundial,,,0.295
+WC-1966,1966,England,T-09,Brazil,BRA,CONMEBOL,0,Fase de grupos,1,0,3,1,0,2,4,6,-2,3,1.0,BRA,328.343791519407,1966,86.139,1966,directo,0.359,Q1 - más bajo,0.035
+WC-1966,1966,England,T-41,Italy,ITA,UEFA,0,Fase de grupos,1,0,3,1,0,2,2,2,0,3,1.0,ITA,1458.94713889011,1966,52.519,1966,directo,1.593,Q3 - medio alto,0.057
+WC-1966,1966,England,T-73,Spain,ESP,UEFA,0,Fase de grupos,1,0,3,1,0,2,4,5,-1,3,1.0,ESP,915.62923367863,1966,32.283,1966,directo,1.0,Q2 - medio bajo,0.093
+WC-1966,1966,England,T-46,Mexico,MEX,CONCACAF,0,Fase de grupos,1,0,3,0,2,1,1,3,-2,2,0.667,MEX,544.935854193449,1966,44.629,1966,directo,0.595,Q1 - más bajo,0.045
+WC-1966,1966,England,T-13,Chile,CHL,CONMEBOL,0,Fase de grupos,1,0,3,0,1,2,2,5,-3,1,0.333,CHL,790.361773771396,1966,9.182,1966,directo,0.863,Q2 - medio bajo,0.109
+WC-1966,1966,England,T-30,France,FRA,UEFA,0,Fase de grupos,1,0,3,0,1,2,2,5,-3,1,0.333,FRA,2172.59339649824,1966,50.312,1966,directo,2.373,Q4 - más alto,0.02
+WC-1966,1966,England,T-10,Bulgaria,BGR,UEFA,0,Fase de grupos,1,0,3,0,0,3,1,8,-7,0,0.0,BGR,,,8.258,1966,sin dato en el Banco Mundial,,,0.0
+WC-1966,1966,England,T-75,Switzerland,CHE,UEFA,0,Fase de grupos,1,0,3,0,0,3,1,9,-8,0,0.0,CHE,3090.72694245252,1966,5.918,1966,directo,3.376,Q4 - más alto,0.0
+WC-1970,1970,Mexico,T-09,Brazil,BRA,CONMEBOL,0,Campeón,6,1,6,6,0,0,19,7,12,18,3.0,BRA,443.799484982738,1970,95.376,1970,directo,0.308,Q1 - más bajo,0.189
+WC-1970,1970,Mexico,T-41,Italy,ITA,UEFA,0,Final,5,0,6,3,2,1,10,8,2,11,1.833,ITA,2111.71986404332,1970,53.822,1970,directo,1.468,Q3 - medio alto,0.204
+WC-1970,1970,Mexico,T-86,West Germany,DEU,UEFA,0,Semifinal,4,0,6,5,0,1,17,10,7,15,2.5,DEU,2771.28310514754,1970,,,aproximado (solo PIB per cápita),1.926,Q4 - más alto,
+WC-1970,1970,Mexico,T-84,Uruguay,URY,CONMEBOL,0,Semifinal,4,0,6,2,1,3,4,5,-1,7,1.167,URY,765.763011986694,1970,2.791,1970,directo,0.532,Q2 - medio bajo,2.508
+WC-1970,1970,Mexico,T-46,Mexico,MEX,CONCACAF,1,Cuartos de final,3,0,4,2,1,1,6,4,2,7,1.75,MEX,699.006845485029,1970,50.815,1970,directo,0.486,Q2 - medio bajo,0.138
+WC-1970,1970,Mexico,T-72,Soviet Union,SUN,UEFA,0,Cuartos de final,3,0,4,2,1,1,6,2,4,7,1.75,,,,,,estado histórico sin equivalente,,,
+WC-1970,1970,Mexico,T-28,England,ENG,UEFA,0,Cuartos de final,3,0,4,2,0,2,4,4,0,6,1.5,GBR,2347.54431773747,1970,,,aproximado (solo PIB per cápita),1.632,Q3 - medio alto,
+WC-1970,1970,Mexico,T-56,Peru,PER,CONMEBOL,0,Cuartos de final,3,0,4,2,0,2,9,9,0,6,1.5,PER,550.484609442545,1970,13.501,1970,directo,0.383,Q2 - medio bajo,0.444
+WC-1970,1970,Mexico,T-74,Sweden,SWE,UEFA,0,Fase de grupos,1,0,3,1,1,1,2,2,0,4,1.333,SWE,4729.35071602705,1970,8.043,1970,directo,3.287,Q4 - más alto,0.497
+WC-1970,1970,Mexico,T-06,Belgium,BEL,UEFA,0,Fase de grupos,1,0,3,1,0,2,4,5,-1,3,1.0,BEL,2765.89099664794,1970,9.656,1970,directo,1.922,Q4 - más alto,0.311
+WC-1970,1970,Mexico,T-61,Romania,ROU,UEFA,0,Fase de grupos,1,0,3,1,0,2,4,5,-1,3,1.0,ROU,,,20.25,1970,sin dato en el Banco Mundial,,,0.148
+WC-1970,1970,Mexico,T-40,Israel,ISR,UEFA,0,Fase de grupos,1,0,3,0,2,1,1,3,-2,2,0.667,ISR,2488.95164576854,1970,2.974,1970,directo,1.73,Q3 - medio alto,0.672
+WC-1970,1970,Mexico,T-10,Bulgaria,BGR,UEFA,0,Fase de grupos,1,0,3,0,1,2,5,9,-4,1,0.333,BGR,,,8.49,1970,sin dato en el Banco Mundial,,,0.118
+WC-1970,1970,Mexico,T-47,Morocco,MAR,CAF,0,Fase de grupos,1,0,3,0,1,2,2,6,-4,1,0.333,MAR,260.26513671875,1970,15.129,1970,directo,0.181,Q1 - más bajo,0.066
+WC-1970,1970,Mexico,T-21,Czechoslovakia,CSK,UEFA,0,Fase de grupos,1,0,3,0,0,3,2,7,-5,0,0.0,,,,,,estado histórico sin equivalente,,,
+WC-1970,1970,Mexico,T-27,El Salvador,SLV,CONCACAF,0,Fase de grupos,1,0,3,0,0,3,0,9,-9,0,0.0,SLV,308.798853901934,1970,3.669,1970,directo,0.215,Q1 - más bajo,0.0
+WC-1974,1974,West Germany,T-86,West Germany,DEU,UEFA,1,Campeón,6,1,7,6,0,1,13,4,9,18,2.571,DEU,5659.73787773336,1974,,,aproximado (solo PIB per cápita),1.748,Q3 - medio alto,
+WC-1974,1974,West Germany,T-48,Netherlands,NLD,UEFA,0,Final,5,0,7,5,1,1,15,3,12,16,2.286,NLD,6450.45770236493,1974,13.545,1974,directo,1.993,Q4 - más alto,1.181
+WC-1974,1974,West Germany,T-57,Poland,POL,UEFA,0,Semifinal,4,0,7,6,0,1,16,5,11,18,2.571,POL,,,33.679,1974,sin dato en el Banco Mundial,,,0.534
+WC-1974,1974,West Germany,T-09,Brazil,BRA,CONMEBOL,0,Semifinal,4,0,7,3,2,2,6,4,2,11,1.571,BRA,1044.76980947499,1974,105.09,1974,directo,0.323,Q1 - más bajo,0.105
+WC-1974,1974,West Germany,T-24,East Germany,DDR,UEFA,0,Segunda fase de grupos,3,0,6,2,2,2,5,5,0,8,1.333,,,,,,estado histórico sin equivalente,,,
+WC-1974,1974,West Germany,T-74,Sweden,SWE,UEFA,0,Segunda fase de grupos,3,0,6,2,2,2,7,6,1,8,1.333,SWE,8078.18604272449,1974,8.16,1974,directo,2.495,Q4 - más alto,0.98
+WC-1974,1974,West Germany,T-03,Argentina,ARG,CONMEBOL,0,Segunda fase de grupos,3,0,6,1,2,3,9,12,-3,5,0.833,ARG,2844.96990526761,1974,25.461,1974,directo,0.879,Q2 - medio bajo,0.196
+WC-1974,1974,West Germany,T-87,Yugoslavia,YUG,UEFA,0,Segunda fase de grupos,3,0,6,1,2,3,12,7,5,5,0.833,,,,,,estado histórico sin equivalente,,,
+WC-1974,1974,West Germany,T-64,Scotland,SCO,UEFA,0,Fase de grupos,1,0,3,1,2,0,3,1,2,5,1.667,GBR,3665.8627976419,1974,,,aproximado (solo PIB per cápita),1.132,Q3 - medio alto,
+WC-1974,1974,West Germany,T-41,Italy,ITA,UEFA,0,Fase de grupos,1,0,3,1,1,1,5,4,1,4,1.333,ITA,3629.49182319594,1974,55.111,1974,directo,1.121,Q3 - medio alto,0.073
+WC-1974,1974,West Germany,T-10,Bulgaria,BGR,UEFA,0,Fase de grupos,1,0,3,0,2,1,2,5,-3,2,0.667,BGR,,,8.679,1974,sin dato en el Banco Mundial,,,0.23
+WC-1974,1974,West Germany,T-13,Chile,CHL,CONMEBOL,0,Fase de grupos,1,0,3,0,2,1,1,2,-1,2,0.667,CHL,1578.5836760852,1974,10.506,1974,directo,0.488,Q2 - medio bajo,0.19
+WC-1974,1974,West Germany,T-04,Australia,AUS,AFC,0,Fase de grupos,1,0,3,0,1,2,0,5,-5,1,0.333,AUS,6491.74521621099,1974,13.723,1974,directo,2.005,Q4 - más alto,0.073
+WC-1974,1974,West Germany,T-84,Uruguay,URY,CONMEBOL,0,Fase de grupos,1,0,3,0,1,2,1,6,-5,1,0.333,URY,1433.17797475063,1974,2.854,1974,directo,0.443,Q2 - medio bajo,0.35
+WC-1974,1974,West Germany,T-34,Haiti,HTI,CONCACAF,0,Fase de grupos,1,0,3,0,0,3,2,14,-12,0,0.0,HTI,113.039260601755,1974,5.002,1974,directo,0.035,Q1 - más bajo,0.0
+WC-1974,1974,West Germany,T-88,Zaire,COD,CAF,0,Fase de grupos,1,0,3,0,0,3,0,14,-14,0,0.0,COD,428.074954493294,1974,22.419,1974,directo,0.132,Q1 - más bajo,0.0
+WC-1978,1978,Argentina,T-03,Argentina,ARG,CONMEBOL,1,Campeón,6,1,7,5,1,1,15,4,11,16,2.286,ARG,3282.06304446289,1978,27.132,1978,directo,0.754,Q2 - medio bajo,0.59
+WC-1978,1978,Argentina,T-48,Netherlands,NLD,UEFA,0,Final,5,0,7,3,2,2,15,10,5,11,1.571,NLD,11195.8424872959,1978,13.942,1978,directo,2.572,Q4 - más alto,0.789
+WC-1978,1978,Argentina,T-09,Brazil,BRA,CONMEBOL,0,Semifinal,4,0,7,4,3,0,10,3,7,15,2.143,BRA,1732.50012204556,1978,115.601,1978,directo,0.398,Q2 - medio bajo,0.13
+WC-1978,1978,Argentina,T-41,Italy,ITA,UEFA,0,Semifinal,4,0,7,4,1,2,9,6,3,13,1.857,ITA,5623.42917622719,1978,56.155,1978,directo,1.292,Q3 - medio alto,0.232
+WC-1978,1978,Argentina,T-57,Poland,POL,UEFA,0,Segunda fase de grupos,3,0,6,3,1,2,6,6,0,10,1.667,POL,,,34.966,1978,sin dato en el Banco Mundial,,,0.286
+WC-1978,1978,Argentina,T-05,Austria,AUT,UEFA,0,Segunda fase de grupos,3,0,6,3,0,3,7,10,-3,9,1.5,AUT,8173.32926347245,1978,7.562,1978,directo,1.877,Q3 - medio alto,1.19
+WC-1978,1978,Argentina,T-56,Peru,PER,CONMEBOL,0,Segunda fase de grupos,3,0,6,2,1,3,7,12,-5,7,1.167,PER,756.347306761911,1978,16.516,1978,directo,0.174,Q1 - más bajo,0.424
+WC-1978,1978,Argentina,T-86,West Germany,DEU,UEFA,0,Segunda fase de grupos,3,0,6,1,4,1,10,5,5,7,1.167,DEU,9516.78283228907,1978,,,aproximado (solo PIB per cápita),2.186,Q4 - más alto,
+WC-1978,1978,Argentina,T-64,Scotland,SCO,UEFA,0,Fase de grupos,1,0,3,1,1,1,5,6,-1,4,1.333,GBR,5976.93816899991,1978,,,aproximado (solo PIB per cápita),1.373,Q3 - medio alto,
+WC-1978,1978,Argentina,T-73,Spain,ESP,UEFA,0,Fase de grupos,1,0,3,1,1,1,2,2,0,4,1.333,ESP,4353.3273744052,1978,36.865,1978,directo,1.0,Q2 - medio bajo,0.109
+WC-1978,1978,Argentina,T-79,Tunisia,TUN,CAF,0,Fase de grupos,1,0,3,1,1,1,3,2,1,4,1.333,TUN,945.964678061001,1978,6.309,1978,directo,0.217,Q1 - más bajo,0.634
+WC-1978,1978,Argentina,T-30,France,FRA,UEFA,0,Fase de grupos,1,0,3,1,0,2,5,5,0,3,1.0,FRA,9166.59011961391,1978,54.734,1978,directo,2.106,Q4 - más alto,0.055
+WC-1978,1978,Argentina,T-38,Iran,IRN,AFC,0,Fase de grupos,1,0,3,0,1,2,2,8,-6,1,0.333,IRN,2100.77015324703,1978,37.127,1978,directo,0.483,Q2 - medio bajo,0.027
+WC-1978,1978,Argentina,T-74,Sweden,SWE,UEFA,0,Fase de grupos,1,0,3,0,1,2,1,3,-2,1,0.333,SWE,12602.2217238449,1978,8.276,1978,directo,2.895,Q4 - más alto,0.121
+WC-1978,1978,Argentina,T-36,Hungary,HUN,UEFA,0,Fase de grupos,1,0,3,0,0,3,3,8,-5,0,0.0,HUN,1617.87853402771,1978,10.685,1978,directo,0.372,Q1 - más bajo,0.0
+WC-1978,1978,Argentina,T-46,Mexico,MEX,CONCACAF,0,Fase de grupos,1,0,3,0,0,3,2,12,-10,0,0.0,MEX,1604.40920452482,1978,63.979,1978,directo,0.369,Q1 - más bajo,0.0
+WC-1982,1982,Spain,T-41,Italy,ITA,UEFA,0,Campeón,6,1,7,4,3,0,12,6,6,15,2.143,ITA,7573.93967597775,1982,56.544,1982,directo,1.19,Q3 - medio alto,0.265
+WC-1982,1982,Spain,T-86,West Germany,DEU,UEFA,0,Final,5,0,7,3,2,2,12,10,2,11,1.571,DEU,9950.05926025365,1982,,,aproximado (solo PIB per cápita),1.563,Q4 - más alto,
+WC-1982,1982,Spain,T-57,Poland,POL,UEFA,0,Semifinal,4,0,7,3,3,1,11,5,6,12,1.714,POL,,,36.23,1982,sin dato en el Banco Mundial,,,0.331
+WC-1982,1982,Spain,T-30,France,FRA,UEFA,0,Semifinal,4,0,7,3,2,2,16,12,4,11,1.571,FRA,10359.8920663549,1982,55.807,1982,directo,1.628,Q4 - más alto,0.197
+WC-1982,1982,Spain,T-09,Brazil,BRA,CONMEBOL,0,Segunda fase de grupos,3,0,5,4,0,1,15,6,9,12,2.4,BRA,2137.6250359394,1982,126.923,1982,directo,0.336,Q2 - medio bajo,0.095
+WC-1982,1982,Spain,T-28,England,ENG,UEFA,0,Segunda fase de grupos,3,0,5,3,2,0,6,1,5,11,2.2,GBR,9146.07735701852,1982,,,aproximado (solo PIB per cápita),1.437,Q3 - medio alto,
+WC-1982,1982,Spain,T-72,Soviet Union,SUN,UEFA,0,Segunda fase de grupos,3,0,5,2,2,1,7,4,3,8,1.6,,,,,,estado histórico sin equivalente,,,
+WC-1982,1982,Spain,T-05,Austria,AUT,UEFA,0,Segunda fase de grupos,3,0,5,2,1,2,5,4,1,7,1.4,AUT,9373.48820626125,1982,7.574,1982,directo,1.473,Q4 - más alto,0.924
+WC-1982,1982,Spain,T-06,Belgium,BEL,UEFA,0,Segunda fase de grupos,3,0,5,2,1,2,3,5,-2,7,1.4,BEL,9343.86109959618,1982,9.856,1982,directo,1.468,Q4 - más alto,0.71
+WC-1982,1982,Spain,T-03,Argentina,ARG,CONMEBOL,0,Segunda fase de grupos,3,0,5,2,0,3,8,7,1,6,1.2,ARG,2914.76708504176,1982,28.924,1982,directo,0.458,Q2 - medio bajo,0.207
+WC-1982,1982,Spain,T-52,Northern Ireland,NIR,UEFA,0,Segunda fase de grupos,3,0,5,1,3,1,5,7,-2,6,1.2,GBR,9146.07735701852,1982,,,aproximado (solo PIB per cápita),1.437,Q3 - medio alto,
+WC-1982,1982,Spain,T-73,Spain,ESP,UEFA,1,Segunda fase de grupos,3,0,5,1,2,2,4,5,-1,5,1.0,ESP,5156.02303792945,1982,37.986,1982,directo,0.81,Q2 - medio bajo,0.132
+WC-1982,1982,Spain,T-01,Algeria,DZA,CAF,0,Fase de grupos,1,0,3,2,0,1,5,5,0,6,2.0,DZA,2274.87800990349,1982,19.872,1982,directo,0.357,Q2 - medio bajo,0.302
+WC-1982,1982,Spain,T-36,Hungary,HUN,UEFA,0,Fase de grupos,1,0,3,1,1,1,12,6,6,4,1.333,HUN,2255.06405686887,1982,10.706,1982,directo,0.354,Q2 - medio bajo,0.374
+WC-1982,1982,Spain,T-64,Scotland,SCO,UEFA,0,Fase de grupos,1,0,3,1,1,1,8,8,0,4,1.333,GBR,9146.07735701852,1982,,,aproximado (solo PIB per cápita),1.437,Q3 - medio alto,
+WC-1982,1982,Spain,T-87,Yugoslavia,YUG,UEFA,0,Fase de grupos,1,0,3,1,1,1,2,2,0,4,1.333,,,,,,estado histórico sin equivalente,,,
+WC-1982,1982,Spain,T-11,Cameroon,CMR,CAF,0,Fase de grupos,1,0,3,0,3,0,1,1,0,3,1.0,CMR,732.250719743892,1982,9.029,1982,directo,0.115,Q1 - más bajo,0.332
+WC-1982,1982,Spain,T-21,Czechoslovakia,CSK,UEFA,0,Fase de grupos,1,0,3,0,2,1,2,4,-2,2,0.667,,,,,,estado histórico sin equivalente,,,
+WC-1982,1982,Spain,T-35,Honduras,HND,CONCACAF,0,Fase de grupos,1,0,3,0,2,1,2,3,-1,2,0.667,HND,914.30883859664,1982,3.959,1982,directo,0.144,Q1 - más bajo,0.505
+WC-1982,1982,Spain,T-56,Peru,PER,CONMEBOL,0,Fase de grupos,1,0,3,0,2,1,2,6,-4,2,0.667,PER,1194.45000618562,1982,18.247,1982,directo,0.188,Q1 - más bajo,0.11
+WC-1982,1982,Spain,T-45,Kuwait,KWT,AFC,0,Fase de grupos,1,0,3,0,1,2,2,6,-4,1,0.333,KWT,12978.8949980867,1982,1.662,1982,directo,2.039,Q4 - más alto,0.602
+WC-1982,1982,Spain,T-13,Chile,CHL,CONMEBOL,0,Fase de grupos,1,0,3,0,0,3,3,8,-5,0,0.0,CHL,1663.28043251256,1982,11.85,1982,directo,0.261,Q1 - más bajo,0.0
+WC-1982,1982,Spain,T-27,El Salvador,SLV,CONCACAF,0,Fase de grupos,1,0,3,0,0,3,1,13,-12,0,0.0,SLV,735.360954743528,1982,4.622,1982,directo,0.116,Q1 - más bajo,0.0
+WC-1982,1982,Spain,T-49,New Zealand,NZL,OFC,0,Fase de grupos,1,0,3,0,0,3,2,12,-10,0,0.0,NZL,7656.47573238963,1982,3.156,1982,directo,1.203,Q3 - medio alto,0.0
+WC-1986,1986,Mexico,T-03,Argentina,ARG,CONMEBOL,0,Campeón,6,1,7,6,1,0,14,5,9,19,2.714,ARG,3436.07819471053,1986,30.812,1986,directo,0.942,Q2 - medio bajo,0.617
+WC-1986,1986,Mexico,T-86,West Germany,DEU,UEFA,0,Final,5,0,7,3,2,2,8,7,1,11,1.571,DEU,13511.1520027486,1986,,,aproximado (solo PIB per cápita),3.703,Q4 - más alto,
+WC-1986,1986,Mexico,T-30,France,FRA,UEFA,0,Semifinal,4,0,7,4,2,1,12,6,6,14,2.0,FRA,13430.4824599685,1986,56.956,1986,directo,3.681,Q4 - más alto,0.246
+WC-1986,1986,Mexico,T-06,Belgium,BEL,UEFA,0,Semifinal,4,0,7,2,2,3,12,15,-3,8,1.143,BEL,12170.0406962702,1986,9.862,1986,directo,3.335,Q4 - más alto,0.811
+WC-1986,1986,Mexico,T-09,Brazil,BRA,CONMEBOL,0,Cuartos de final,3,0,5,4,1,0,10,1,9,13,2.6,BRA,1854.03775211919,1986,138.336,1986,directo,0.508,Q1 - más bajo,0.094
+WC-1986,1986,Mexico,T-46,Mexico,MEX,CONCACAF,1,Cuartos de final,3,0,5,3,2,0,6,2,4,11,2.2,MEX,1756.93563367491,1986,76.586,1986,directo,0.481,Q1 - más bajo,0.144
+WC-1986,1986,Mexico,T-73,Spain,ESP,UEFA,0,Cuartos de final,3,0,5,3,1,1,11,4,7,10,2.0,ESP,6508.8506547565,1986,38.585,1986,directo,1.784,Q3 - medio alto,0.259
+WC-1986,1986,Mexico,T-28,England,ENG,UEFA,0,Cuartos de final,3,0,5,2,1,2,7,3,4,7,1.4,GBR,10611.112210096,1986,,,aproximado (solo PIB per cápita),2.908,Q3 - medio alto,
+WC-1986,1986,Mexico,T-22,Denmark,DNK,UEFA,0,Octavos de final,2,0,4,3,0,1,10,6,4,9,2.25,DNK,17136.6297376226,1986,5.121,1986,directo,4.696,Q4 - más alto,1.757
+WC-1986,1986,Mexico,T-72,Soviet Union,SUN,UEFA,0,Octavos de final,2,0,4,2,1,1,12,5,7,7,1.75,,,,,,estado histórico sin equivalente,,,
+WC-1986,1986,Mexico,T-41,Italy,ITA,UEFA,0,Octavos de final,2,0,4,1,2,1,5,6,-1,5,1.25,ITA,11341.0939892903,1986,56.596,1986,directo,3.108,Q4 - más alto,0.088
+WC-1986,1986,Mexico,T-47,Morocco,MAR,CAF,0,Octavos de final,2,0,4,1,2,1,3,2,1,5,1.25,MAR,855.169311523438,1986,22.601,1986,directo,0.234,Q1 - más bajo,0.221
+WC-1986,1986,Mexico,T-55,Paraguay,PRY,CONMEBOL,0,Octavos de final,2,0,4,1,2,1,4,6,-2,5,1.25,PRY,1031.15623781062,1986,3.611,1986,directo,0.283,Q1 - más bajo,1.385
+WC-1986,1986,Mexico,T-57,Poland,POL,UEFA,0,Octavos de final,2,0,4,1,1,2,1,7,-6,4,1.0,POL,,,37.456,1986,sin dato en el Banco Mundial,,,0.107
+WC-1986,1986,Mexico,T-10,Bulgaria,BGR,UEFA,0,Octavos de final,2,0,4,0,2,2,2,6,-4,2,0.5,BGR,2261.7950288324,1986,8.958,1986,directo,0.62,Q1 - más bajo,0.223
+WC-1986,1986,Mexico,T-84,Uruguay,URY,CONMEBOL,0,Octavos de final,2,0,4,0,2,2,2,8,-6,2,0.5,URY,1938.8108486947,1986,3.033,1986,directo,0.531,Q1 - más bajo,0.659
+WC-1986,1986,Mexico,T-36,Hungary,HUN,UEFA,0,Fase de grupos,1,0,3,1,0,2,2,9,-7,3,1.0,HUN,2330.84188308476,1986,10.631,1986,directo,0.639,Q2 - medio bajo,0.282
+WC-1986,1986,Mexico,T-58,Portugal,PRT,UEFA,0,Fase de grupos,1,0,3,1,0,2,2,4,-2,3,1.0,PRT,3861.9484333688,1986,10.033,1986,directo,1.058,Q3 - medio alto,0.299
+WC-1986,1986,Mexico,T-01,Algeria,DZA,CAF,0,Fase de grupos,1,0,3,0,1,2,1,5,-4,1,0.333,DZA,2800.20270812187,1986,22.745,1986,directo,0.767,Q2 - medio bajo,0.044
+WC-1986,1986,Mexico,T-52,Northern Ireland,NIR,UEFA,0,Fase de grupos,1,0,3,0,1,2,2,6,-4,1,0.333,GBR,10611.112210096,1986,,,aproximado (solo PIB per cápita),2.908,Q3 - medio alto,
+WC-1986,1986,Mexico,T-64,Scotland,SCO,UEFA,0,Fase de grupos,1,0,3,0,1,2,1,3,-2,1,0.333,GBR,10611.112210096,1986,,,aproximado (solo PIB per cápita),2.908,Q3 - medio alto,
+WC-1986,1986,Mexico,T-71,South Korea,KOR,AFC,0,Fase de grupos,1,0,3,0,1,2,4,7,-3,1,0.333,KOR,2910.82908054352,1986,41.214,1986,directo,0.798,Q2 - medio bajo,0.024
+WC-1986,1986,Mexico,T-12,Canada,CAN,CONCACAF,0,Fase de grupos,1,0,3,0,0,3,0,5,-5,0,0.0,CAN,14521.1800806,1986,26.1,1986,directo,3.979,Q4 - más alto,0.0
+WC-1986,1986,Mexico,T-39,Iraq,IRQ,AFC,0,Fase de grupos,1,0,3,0,0,3,1,4,-3,0,0.0,IRQ,2940.40623181091,1986,16.074,1986,directo,0.806,Q2 - medio bajo,0.0
+WC-1990,1990,Italy,T-86,West Germany,DEU,UEFA,0,Campeón,6,1,7,5,2,0,15,5,10,17,2.429,DEU,22385.6778250275,1990,,,aproximado (solo PIB per cápita),1.595,Q4 - más alto,
+WC-1990,1990,Italy,T-03,Argentina,ARG,CONMEBOL,0,Final,5,0,7,2,3,2,5,4,1,9,1.286,ARG,4315.33403111588,1990,32.756,1990,directo,0.308,Q2 - medio bajo,0.275
+WC-1990,1990,Italy,T-41,Italy,ITA,UEFA,1,Semifinal,4,0,7,6,1,0,10,2,8,19,2.714,ITA,20873.7834092719,1990,56.719,1990,directo,1.488,Q3 - medio alto,0.335
+WC-1990,1990,Italy,T-28,England,ENG,UEFA,0,Semifinal,4,0,7,3,3,1,8,6,2,12,1.714,GBR,19095.4669984608,1990,,,aproximado (solo PIB per cápita),1.361,Q3 - medio alto,
+WC-1990,1990,Italy,T-87,Yugoslavia,YUG,UEFA,0,Cuartos de final,3,0,5,3,1,1,8,6,2,10,2.0,,,,,,estado histórico sin equivalente,,,
+WC-1990,1990,Italy,T-11,Cameroon,CMR,CAF,0,Cuartos de final,3,0,5,3,0,2,7,9,-2,9,1.8,CMR,1086.71700937081,1990,11.332,1990,directo,0.077,Q1 - más bajo,0.794
+WC-1990,1990,Italy,T-21,Czechoslovakia,CSK,UEFA,0,Cuartos de final,3,0,5,3,0,2,10,5,5,9,1.8,,,,,,estado histórico sin equivalente,,,
+WC-1990,1990,Italy,T-60,Republic of Ireland,IRL,UEFA,0,Cuartos de final,3,0,5,0,4,1,2,3,-1,4,0.8,IRL,14031.3025675469,1990,3.514,1990,directo,1.0,Q2 - medio bajo,1.138
+WC-1990,1990,Italy,T-09,Brazil,BRA,CONMEBOL,0,Octavos de final,2,0,4,3,0,1,4,2,2,9,2.25,BRA,2581.14187449078,1990,149.143,1990,directo,0.184,Q1 - más bajo,0.06
+WC-1990,1990,Italy,T-73,Spain,ESP,UEFA,0,Octavos de final,2,0,4,2,1,1,6,4,2,7,1.75,ESP,13795.0159385128,1990,38.867,1990,directo,0.983,Q2 - medio bajo,0.18
+WC-1990,1990,Italy,T-06,Belgium,BEL,UEFA,0,Octavos de final,2,0,4,2,0,2,6,4,2,6,1.5,BEL,20600.3752789827,1990,9.967,1990,directo,1.468,Q3 - medio alto,0.602
+WC-1990,1990,Italy,T-17,Costa Rica,CRI,CONCACAF,0,Octavos de final,2,0,4,2,0,2,4,6,-2,6,1.5,CRI,1829.6687089559,1990,3.122,1990,directo,0.13,Q1 - más bajo,1.922
+WC-1990,1990,Italy,T-61,Romania,ROU,UEFA,0,Octavos de final,2,0,4,1,2,1,4,3,1,5,1.25,ROU,1648.48522974542,1990,23.202,1990,directo,0.117,Q1 - más bajo,0.215
+WC-1990,1990,Italy,T-16,Colombia,COL,CONMEBOL,0,Octavos de final,2,0,4,1,1,2,4,4,0,4,1.0,COL,1474.8455285342,1990,32.44,1990,directo,0.105,Q1 - más bajo,0.123
+WC-1990,1990,Italy,T-84,Uruguay,URY,CONMEBOL,0,Octavos de final,2,0,4,1,1,2,2,5,-3,4,1.0,URY,2995.36105663465,1990,3.104,1990,directo,0.213,Q2 - medio bajo,1.289
+WC-1990,1990,Italy,T-48,Netherlands,NLD,UEFA,0,Octavos de final,2,0,4,0,3,1,3,4,-1,3,0.75,NLD,21322.1944802703,1990,14.952,1990,directo,1.52,Q3 - medio alto,0.201
+WC-1990,1990,Italy,T-05,Austria,AUT,UEFA,0,Fase de grupos,1,0,3,1,0,2,2,3,-1,3,1.0,AUT,21596.068219998,1990,7.678,1990,directo,1.539,Q4 - más alto,0.391
+WC-1990,1990,Italy,T-64,Scotland,SCO,UEFA,0,Fase de grupos,1,0,3,1,0,2,2,3,-1,3,1.0,GBR,19095.4669984608,1990,,,aproximado (solo PIB per cápita),1.361,Q3 - medio alto,
+WC-1990,1990,Italy,T-72,Soviet Union,SUN,UEFA,0,Fase de grupos,1,0,3,1,0,2,4,4,0,3,1.0,,,,,,estado histórico sin equivalente,,,
+WC-1990,1990,Italy,T-26,Egypt,EGY,CAF,0,Fase de grupos,1,0,3,0,2,1,1,2,-1,2,0.667,EGY,735.982935028025,1990,58.397,1990,directo,0.052,Q1 - más bajo,0.034
+WC-1990,1990,Italy,T-71,South Korea,KOR,AFC,0,Fase de grupos,1,0,3,0,0,3,1,6,-5,0,0.0,KOR,6812.9019416767,1990,42.869,1990,directo,0.486,Q2 - medio bajo,0.0
+WC-1990,1990,Italy,T-74,Sweden,SWE,UEFA,0,Fase de grupos,1,0,3,0,0,3,3,6,-3,0,0.0,SWE,30549.3185706762,1990,8.559,1990,directo,2.177,Q4 - más alto,0.0
+WC-1990,1990,Italy,T-82,United Arab Emirates,ARE,AFC,0,Fase de grupos,1,0,3,0,0,3,2,11,-9,0,0.0,ARE,26709.9567949611,1990,1.898,1990,directo,1.904,Q4 - más alto,0.0
+WC-1990,1990,Italy,T-83,United States,USA,CONCACAF,0,Fase de grupos,1,0,3,0,0,3,2,8,-6,0,0.0,USA,23888.6000088133,1990,249.623,1990,directo,1.703,Q4 - más alto,0.0
+WC-1994,1994,United States,T-09,Brazil,BRA,CONMEBOL,0,Campeón,6,1,7,5,2,0,11,3,8,17,2.429,BRA,3298.71250747787,1994,159.265,1994,directo,0.309,Q2 - medio bajo,0.107
+WC-1994,1994,United States,T-41,Italy,ITA,UEFA,0,Final,5,0,7,4,2,1,8,5,3,14,2.0,ITA,19382.2002150155,1994,56.843,1994,directo,1.817,Q3 - medio alto,0.246
+WC-1994,1994,United States,T-74,Sweden,SWE,UEFA,0,Semifinal,4,0,7,3,3,1,15,8,7,12,1.714,SWE,26045.5196995275,1994,8.781,1994,directo,2.441,Q4 - más alto,1.367
+WC-1994,1994,United States,T-10,Bulgaria,BGR,UEFA,0,Semifinal,4,0,7,3,1,3,10,11,-1,10,1.429,BGR,1149.89347084177,1994,8.444,1994,directo,0.108,Q1 - más bajo,1.184
+WC-1994,1994,United States,T-31,Germany,DEU,UEFA,0,Cuartos de final,3,0,5,3,1,1,9,7,2,10,2.0,DEU,27201.9593555204,1994,81.438,1994,directo,2.55,Q4 - más alto,0.123
+WC-1994,1994,United States,T-61,Romania,ROU,UEFA,0,Cuartos de final,3,0,5,3,1,1,10,9,1,10,2.0,ROU,1323.03237766927,1994,22.73,1994,directo,0.124,Q1 - más bajo,0.44
+WC-1994,1994,United States,T-48,Netherlands,NLD,UEFA,0,Cuartos de final,3,0,5,3,0,2,8,6,2,9,1.8,NLD,24682.5866742863,1994,15.383,1994,directo,2.314,Q4 - más alto,0.585
+WC-1994,1994,United States,T-73,Spain,ESP,UEFA,0,Cuartos de final,3,0,5,2,2,1,10,6,4,8,1.6,ESP,13405.704414883,1994,39.549,1994,directo,1.257,Q3 - medio alto,0.202
+WC-1994,1994,United States,T-03,Argentina,ARG,CONMEBOL,0,Octavos de final,2,0,4,2,0,2,8,6,2,6,1.5,ARG,7437.56242327594,1994,34.613,1994,directo,0.697,Q2 - medio bajo,0.173
+WC-1994,1994,United States,T-06,Belgium,BEL,UEFA,0,Octavos de final,2,0,4,2,0,2,4,4,0,6,1.5,BEL,24208.5547931447,1994,10.116,1994,directo,2.269,Q3 - medio alto,0.593
+WC-1994,1994,United States,T-50,Nigeria,NGA,CAF,0,Octavos de final,2,0,4,2,0,2,7,4,3,6,1.5,NGA,744.884247151377,1994,107.936,1994,directo,0.07,Q1 - más bajo,0.056
+WC-1994,1994,United States,T-63,Saudi Arabia,SAU,AFC,0,Octavos de final,2,0,4,2,0,2,5,6,-1,6,1.5,SAU,10601.9196697805,1994,12.75,1994,directo,0.994,Q2 - medio bajo,0.471
+WC-1994,1994,United States,T-46,Mexico,MEX,CONCACAF,0,Octavos de final,2,0,4,1,2,1,4,4,0,5,1.25,MEX,6202.36588372862,1994,89.259,1994,directo,0.581,Q2 - medio bajo,0.056
+WC-1994,1994,United States,T-60,Republic of Ireland,IRL,UEFA,0,Octavos de final,2,0,4,1,1,2,2,4,-2,4,1.0,IRL,15902.9296755168,1994,3.59,1994,directo,1.491,Q3 - medio alto,1.114
+WC-1994,1994,United States,T-75,Switzerland,CHE,UEFA,0,Octavos de final,2,0,4,1,1,2,5,7,-2,4,1.0,CHE,43741.1064805172,1994,6.994,1994,directo,4.1,Q4 - más alto,0.572
+WC-1994,1994,United States,T-83,United States,USA,CONCACAF,1,Octavos de final,2,0,4,1,1,2,3,4,-1,4,1.0,USA,27694.853416234,1994,263.126,1994,directo,2.596,Q4 - más alto,0.015
+WC-1994,1994,United States,T-53,Norway,NOR,UEFA,0,Fase de grupos,1,0,3,1,1,1,1,1,0,4,1.333,NOR,29129.7350937014,1994,4.337,1994,directo,2.731,Q4 - más alto,0.922
+WC-1994,1994,United States,T-16,Colombia,COL,CONMEBOL,0,Fase de grupos,1,0,3,1,0,2,4,5,-1,3,1.0,COL,2325.91872973374,1994,35.127,1994,directo,0.218,Q2 - medio bajo,0.085
+WC-1994,1994,United States,T-62,Russia,RUS,UEFA,0,Fase de grupos,1,0,3,1,0,2,7,6,1,3,1.0,RUS,2662.10400390625,1994,148.408,1994,directo,0.25,Q2 - medio bajo,0.02
+WC-1994,1994,United States,T-71,South Korea,KOR,AFC,0,Fase de grupos,1,0,3,0,2,1,4,5,-1,2,0.667,KOR,10733.9888860657,1994,44.642,1994,directo,1.006,Q3 - medio alto,0.045
+WC-1994,1994,United States,T-07,Bolivia,BOL,CONMEBOL,0,Fase de grupos,1,0,3,0,1,2,1,4,-3,1,0.333,BOL,774.035669644318,1994,7.727,1994,directo,0.073,Q1 - más bajo,0.129
+WC-1994,1994,United States,T-11,Cameroon,CMR,CAF,0,Fase de grupos,1,0,3,0,1,2,3,11,-8,1,0.333,CMR,700.70950185009,1994,12.705,1994,directo,0.066,Q1 - más bajo,0.079
+WC-1994,1994,United States,T-33,Greece,GRC,UEFA,0,Fase de grupos,1,0,3,0,0,3,0,10,-10,0,0.0,GRC,10937.0223808611,1994,10.513,1994,directo,1.025,Q3 - medio alto,0.0
+WC-1994,1994,United States,T-47,Morocco,MAR,CAF,0,Fase de grupos,1,0,3,0,0,3,2,5,-3,0,0.0,MAR,1358.79443359375,1994,26.001,1994,directo,0.127,Q1 - más bajo,0.0
+WC-1998,1998,France,T-30,France,FRA,UEFA,1,Campeón,6,1,7,6,1,0,15,2,13,19,2.714,FRA,24869.4030795939,1998,60.191,1998,directo,3.026,Q3 - medio alto,0.316
+WC-1998,1998,France,T-09,Brazil,BRA,CONMEBOL,0,Final,5,0,7,4,1,2,14,10,4,13,1.857,BRA,5105.89099544117,1998,169.16,1998,directo,0.621,Q2 - medio bajo,0.077
+WC-1998,1998,France,T-18,Croatia,HRV,UEFA,0,Semifinal,4,0,7,5,0,2,11,5,6,15,2.143,HRV,5712.49829262763,1998,4.532,1998,directo,0.695,Q2 - medio bajo,3.31
+WC-1998,1998,France,T-48,Netherlands,NLD,UEFA,0,Semifinal,4,0,7,3,3,1,13,7,6,12,1.714,NLD,27924.281808994,1998,15.707,1998,directo,3.398,Q4 - más alto,0.764
+WC-1998,1998,France,T-41,Italy,ITA,UEFA,0,Cuartos de final,3,0,5,3,2,0,8,3,5,11,2.2,ITA,22365.1837644545,1998,56.907,1998,directo,2.721,Q3 - medio alto,0.193
+WC-1998,1998,France,T-03,Argentina,ARG,CONMEBOL,0,Cuartos de final,3,0,5,3,1,1,10,4,6,10,2.0,ARG,8218.99212764682,1998,36.373,1998,directo,1.0,Q2 - medio bajo,0.275
+WC-1998,1998,France,T-31,Germany,DEU,UEFA,0,Cuartos de final,3,0,5,3,1,1,8,6,2,10,2.0,DEU,27395.9440608051,1998,82.047,1998,directo,3.333,Q4 - más alto,0.122
+WC-1998,1998,France,T-22,Denmark,DNK,UEFA,0,Cuartos de final,3,0,5,2,1,2,9,7,2,7,1.4,DNK,33346.4884298957,1998,5.304,1998,directo,4.057,Q4 - más alto,1.32
+WC-1998,1998,France,T-28,England,ENG,UEFA,0,Octavos de final,2,0,4,2,1,1,7,4,3,7,1.75,GBR,28396.3523548013,1998,,,aproximado (solo PIB per cápita),3.455,Q4 - más alto,
+WC-1998,1998,France,T-61,Romania,ROU,UEFA,0,Octavos de final,2,0,4,2,1,1,4,3,1,7,1.75,ROU,1852.5549693339,1998,22.507,1998,directo,0.225,Q1 - más bajo,0.311
+WC-1998,1998,France,T-87,Yugoslavia,YUG,UEFA,0,Octavos de final,2,0,4,2,1,1,5,4,1,7,1.75,,,,,,estado histórico sin equivalente,,,
+WC-1998,1998,France,T-50,Nigeria,NGA,CAF,0,Octavos de final,2,0,4,2,0,2,6,9,-3,6,1.5,NGA,1822.46998452473,1998,119.846,1998,directo,0.222,Q1 - más bajo,0.05
+WC-1998,1998,France,T-46,Mexico,MEX,CONCACAF,0,Octavos de final,2,0,4,1,2,1,8,7,1,5,1.25,MEX,5832.69342004468,1998,95.575,1998,directo,0.71,Q2 - medio bajo,0.052
+WC-1998,1998,France,T-53,Norway,NOR,UEFA,0,Octavos de final,2,0,4,1,2,1,5,5,0,5,1.25,NOR,34515.8977194734,1998,4.431,1998,directo,4.2,Q4 - más alto,1.128
+WC-1998,1998,France,T-55,Paraguay,PRY,CONMEBOL,0,Octavos de final,2,0,4,1,2,1,3,2,1,5,1.25,PRY,1889.88455618586,1998,4.9,1998,directo,0.23,Q1 - más bajo,1.02
+WC-1998,1998,France,T-13,Chile,CHL,CONMEBOL,0,Octavos de final,2,0,4,0,3,1,5,8,-3,3,0.75,CHL,5419.82417297191,1998,15.128,1998,directo,0.659,Q2 - medio bajo,0.198
+WC-1998,1998,France,T-47,Morocco,MAR,CAF,0,Fase de grupos,1,0,3,1,1,1,5,5,0,4,1.333,MAR,1668.49755859375,1998,27.622,1998,directo,0.203,Q1 - más bajo,0.145
+WC-1998,1998,France,T-73,Spain,ESP,UEFA,0,Fase de grupos,1,0,3,1,1,1,8,4,4,4,1.333,ESP,15382.3348573373,1998,40.224,1998,directo,1.872,Q3 - medio alto,0.099
+WC-1998,1998,France,T-06,Belgium,BEL,UEFA,0,Fase de grupos,1,0,3,0,3,0,3,3,0,3,1.0,BEL,25338.4432934904,1998,10.203,1998,directo,3.083,Q3 - medio alto,0.294
+WC-1998,1998,France,T-16,Colombia,COL,CONMEBOL,0,Fase de grupos,1,0,3,1,0,2,1,3,-2,3,1.0,COL,2604.87166959518,1998,37.792,1998,directo,0.317,Q2 - medio bajo,0.079
+WC-1998,1998,France,T-38,Iran,IRN,AFC,0,Fase de grupos,1,0,3,1,0,2,2,4,-2,3,1.0,IRN,1709.19334096046,1998,64.52,1998,directo,0.208,Q1 - más bajo,0.046
+WC-1998,1998,France,T-43,Jamaica,JAM,CONCACAF,0,Fase de grupos,1,0,3,1,0,2,3,9,-6,3,1.0,JAM,3419.49352868739,1998,2.57,1998,directo,0.416,Q2 - medio bajo,1.167
+WC-1998,1998,France,T-05,Austria,AUT,UEFA,0,Fase de grupos,1,0,3,0,2,1,3,4,-1,2,0.667,AUT,27212.4642905708,1998,7.977,1998,directo,3.311,Q3 - medio alto,0.251
+WC-1998,1998,France,T-11,Cameroon,CMR,CAF,0,Fase de grupos,1,0,3,0,2,1,2,5,-3,2,0.667,CMR,798.745621406677,1998,14.145,1998,directo,0.097,Q1 - más bajo,0.141
+WC-1998,1998,France,T-70,South Africa,ZAF,CAF,0,Fase de grupos,1,0,3,0,2,1,3,6,-3,2,0.667,ZAF,3309.60933087472,1998,46.224,1998,directo,0.403,Q2 - medio bajo,0.043
+WC-1998,1998,France,T-10,Bulgaria,BGR,UEFA,0,Fase de grupos,1,0,3,0,1,2,1,7,-6,1,0.333,BGR,1820.5415264678,1998,8.257,1998,directo,0.222,Q1 - más bajo,0.121
+WC-1998,1998,France,T-63,Saudi Arabia,SAU,AFC,0,Fase de grupos,1,0,3,0,1,2,2,7,-5,1,0.333,SAU,9836.05729768574,1998,14.922,1998,directo,1.197,Q3 - medio alto,0.067
+WC-1998,1998,France,T-64,Scotland,SCO,UEFA,0,Fase de grupos,1,0,3,0,1,2,2,6,-4,1,0.333,GBR,28396.3523548013,1998,,,aproximado (solo PIB per cápita),3.455,Q4 - más alto,
+WC-1998,1998,France,T-71,South Korea,KOR,AFC,0,Fase de grupos,1,0,3,0,1,2,2,9,-7,1,0.333,KOR,8583.43557499234,1998,46.287,1998,directo,1.044,Q3 - medio alto,0.022
+WC-1998,1998,France,T-79,Tunisia,TUN,CAF,0,Fase de grupos,1,0,3,0,1,2,1,4,-3,1,0.333,TUN,2285.01933541864,1998,9.542,1998,directo,0.278,Q1 - más bajo,0.105
+WC-1998,1998,France,T-44,Japan,JPN,AFC,0,Fase de grupos,1,0,3,0,0,3,1,4,-3,0,0.0,JPN,32835.1192750829,1998,126.4,1998,directo,3.995,Q4 - más alto,0.0
+WC-1998,1998,France,T-83,United States,USA,CONCACAF,0,Fase de grupos,1,0,3,0,0,3,1,5,-4,0,0.0,USA,32853.6725949234,1998,275.854,1998,directo,3.997,Q4 - más alto,0.0
+WC-2002,2002,"Korea, Japan",T-09,Brazil,BRA,CONMEBOL,0,Campeón,6,1,7,7,0,0,18,4,14,21,3.0,BRA,2855.94018885769,2002,178.503,2002,directo,0.402,Q2 - medio bajo,0.118
+WC-2002,2002,"Korea, Japan",T-31,Germany,DEU,UEFA,0,Final,5,0,7,5,1,1,14,3,11,16,2.286,DEU,25486.5942008748,2002,82.488,2002,directo,3.589,Q4 - más alto,0.194
+WC-2002,2002,"Korea, Japan",T-80,Turkey,TUR,UEFA,0,Semifinal,4,0,7,4,1,2,10,6,4,13,1.857,TUR,3591.08628982587,2002,67.049,2002,directo,0.506,Q2 - medio bajo,0.194
+WC-2002,2002,"Korea, Japan",T-71,South Korea,KOR,AFC,1,Semifinal,4,0,7,3,2,2,8,6,2,11,1.571,KOR,13642.9424537101,2002,47.645,2002,directo,1.921,Q3 - medio alto,0.231
+WC-2002,2002,"Korea, Japan",T-73,Spain,ESP,UEFA,0,Cuartos de final,3,0,5,3,2,0,10,5,5,11,2.2,ESP,17111.0685058941,2002,41.432,2002,directo,2.41,Q3 - medio alto,0.265
+WC-2002,2002,"Korea, Japan",T-28,England,ENG,UEFA,0,Cuartos de final,3,0,5,2,2,1,6,3,3,8,1.6,GBR,30158.7017807858,2002,,,aproximado (solo PIB per cápita),4.247,Q4 - más alto,
+WC-2002,2002,"Korea, Japan",T-65,Senegal,SEN,CAF,0,Cuartos de final,3,0,5,2,2,1,7,6,1,8,1.6,SEN,669.430447319209,2002,10.466,2002,directo,0.094,Q1 - más bajo,0.764
+WC-2002,2002,"Korea, Japan",T-83,United States,USA,CONCACAF,0,Cuartos de final,3,0,5,2,1,2,7,7,0,7,1.4,USA,37997.7424300242,2002,287.625,2002,directo,5.351,Q4 - más alto,0.024
+WC-2002,2002,"Korea, Japan",T-22,Denmark,DNK,UEFA,0,Octavos de final,2,0,4,2,1,1,5,5,0,7,1.75,DNK,33257.1622586509,2002,5.376,2002,directo,4.683,Q4 - más alto,1.302
+WC-2002,2002,"Korea, Japan",T-44,Japan,JPN,AFC,1,Octavos de final,2,0,4,2,1,1,5,3,2,7,1.75,JPN,33315.9165174962,2002,127.445,2002,directo,4.692,Q4 - más alto,0.055
+WC-2002,2002,"Korea, Japan",T-46,Mexico,MEX,CONCACAF,0,Octavos de final,2,0,4,2,1,1,4,4,0,7,1.75,MEX,7983.03398381759,2002,101.549,2002,directo,1.124,Q3 - medio alto,0.069
+WC-2002,2002,"Korea, Japan",T-60,Republic of Ireland,IRL,UEFA,0,Octavos de final,2,0,4,1,3,0,6,3,3,6,1.5,IRL,32705.4345565698,2002,3.932,2002,directo,4.606,Q4 - más alto,1.526
+WC-2002,2002,"Korea, Japan",T-06,Belgium,BEL,UEFA,0,Octavos de final,2,0,4,1,2,1,6,7,-1,5,1.25,BEL,25006.191397109,2002,10.333,2002,directo,3.521,Q4 - más alto,0.484
+WC-2002,2002,"Korea, Japan",T-74,Sweden,SWE,UEFA,0,Octavos de final,2,0,4,1,2,1,5,5,0,5,1.25,SWE,29957.7776664916,2002,8.925,2002,directo,4.219,Q4 - más alto,0.56
+WC-2002,2002,"Korea, Japan",T-41,Italy,ITA,UEFA,0,Octavos de final,2,0,4,1,1,2,5,5,0,4,1.0,ITA,22451.3964379368,2002,57.09,2002,directo,3.162,Q3 - medio alto,0.07
+WC-2002,2002,"Korea, Japan",T-55,Paraguay,PRY,CONMEBOL,0,Octavos de final,2,0,4,1,1,2,6,7,-1,4,1.0,PRY,1367.76506935997,2002,5.261,2002,directo,0.193,Q1 - más bajo,0.76
+WC-2002,2002,"Korea, Japan",T-03,Argentina,ARG,CONMEBOL,0,Fase de grupos,1,0,3,1,1,1,2,2,0,4,1.333,ARG,2569.69963519124,2002,38.029,2002,directo,0.362,Q2 - medio bajo,0.105
+WC-2002,2002,"Korea, Japan",T-11,Cameroon,CMR,CAF,0,Fase de grupos,1,0,3,1,1,1,2,3,-1,4,1.333,CMR,789.623811072554,2002,15.726,2002,directo,0.111,Q1 - más bajo,0.254
+WC-2002,2002,"Korea, Japan",T-17,Costa Rica,CRI,CONCACAF,0,Fase de grupos,1,0,3,1,1,1,5,6,-1,4,1.333,CRI,4067.71854177094,2002,4.076,2002,directo,0.573,Q2 - medio bajo,0.981
+WC-2002,2002,"Korea, Japan",T-70,South Africa,ZAF,CAF,0,Fase de grupos,1,0,3,1,1,1,5,5,0,4,1.333,ZAF,2688.23676032806,2002,48.019,2002,directo,0.379,Q2 - medio bajo,0.083
+WC-2002,2002,"Korea, Japan",T-18,Croatia,HRV,UEFA,0,Fase de grupos,1,0,3,1,0,2,2,3,-1,3,1.0,HRV,6219.56093667781,2002,4.302,2002,directo,0.876,Q2 - medio bajo,0.697
+WC-2002,2002,"Korea, Japan",T-25,Ecuador,ECU,CONMEBOL,0,Fase de grupos,1,0,3,1,0,2,2,4,-2,3,1.0,ECU,2059.1585535974,2002,13.138,2002,directo,0.29,Q1 - más bajo,0.228
+WC-2002,2002,"Korea, Japan",T-57,Poland,POL,UEFA,0,Fase de grupos,1,0,3,1,0,2,3,7,-4,3,1.0,POL,5223.45178967082,2002,38.23,2002,directo,0.736,Q2 - medio bajo,0.078
+WC-2002,2002,"Korea, Japan",T-58,Portugal,PRT,UEFA,0,Fase de grupos,1,0,3,1,0,2,6,4,2,3,1.0,PRT,12936.6928204482,2002,10.42,2002,directo,1.822,Q3 - medio alto,0.288
+WC-2002,2002,"Korea, Japan",T-62,Russia,RUS,UEFA,0,Fase de grupos,1,0,3,1,0,2,4,4,0,3,1.0,RUS,2377.52954101563,2002,145.306,2002,directo,0.335,Q1 - más bajo,0.021
+WC-2002,2002,"Korea, Japan",T-84,Uruguay,URY,CONMEBOL,0,Fase de grupos,1,0,3,0,2,1,4,5,-1,2,0.667,URY,4149.76140312687,2002,3.279,2002,directo,0.584,Q2 - medio bajo,0.61
+WC-2002,2002,"Korea, Japan",T-30,France,FRA,UEFA,0,Fase de grupos,1,0,3,0,1,2,0,3,-3,1,0.333,FRA,24144.5727019529,2002,61.812,2002,directo,3.4,Q3 - medio alto,0.016
+WC-2002,2002,"Korea, Japan",T-50,Nigeria,NGA,CAF,0,Fase de grupos,1,0,3,0,1,2,1,3,-2,1,0.333,NGA,712.164852077686,2002,133.472,2002,directo,0.1,Q1 - más bajo,0.007
+WC-2002,2002,"Korea, Japan",T-79,Tunisia,TUN,CAF,0,Fase de grupos,1,0,3,0,1,2,1,5,-4,1,0.333,TUN,2320.7723805785,2002,9.972,2002,directo,0.327,Q1 - más bajo,0.1
+WC-2002,2002,"Korea, Japan",T-14,China,CHN,AFC,0,Fase de grupos,1,0,3,0,0,3,0,9,-9,0,0.0,CHN,1163.55957673426,2002,1280.4,2002,directo,0.164,Q1 - más bajo,0.0
+WC-2002,2002,"Korea, Japan",T-63,Saudi Arabia,SAU,AFC,0,Fase de grupos,1,0,3,0,0,3,0,12,-12,0,0.0,SAU,10586.0543471363,2002,17.911,2002,directo,1.491,Q3 - medio alto,0.0
+WC-2002,2002,"Korea, Japan",T-69,Slovenia,SVN,UEFA,0,Fase de grupos,1,0,3,0,0,3,2,7,-5,0,0.0,SVN,11639.1297780477,2002,1.995,2002,directo,1.639,Q3 - medio alto,0.0
+WC-2006,2006,Germany,T-41,Italy,ITA,UEFA,0,Campeón,6,1,7,5,2,0,12,2,10,17,2.429,ITA,33537.1286994269,2006,58.4,2006,directo,2.37,Q3 - medio alto,0.291
+WC-2006,2006,Germany,T-30,France,FRA,UEFA,0,Final,5,0,7,4,3,0,9,3,6,15,2.143,FRA,36431.5658906555,2006,63.622,2006,directo,2.574,Q4 - más alto,0.236
+WC-2006,2006,Germany,T-31,Germany,DEU,UEFA,1,Semifinal,4,0,7,5,1,1,14,6,8,16,2.286,DEU,36980.3349948954,2006,82.376,2006,directo,2.613,Q4 - más alto,0.194
+WC-2006,2006,Germany,T-58,Portugal,PRT,UEFA,0,Semifinal,4,0,7,4,1,2,7,5,2,13,1.857,PRT,19839.4540499032,2006,10.522,2006,directo,1.402,Q3 - medio alto,1.236
+WC-2006,2006,Germany,T-09,Brazil,BRA,CONMEBOL,0,Cuartos de final,3,0,5,4,0,1,10,2,8,12,2.4,BRA,5934.14470924968,2006,186.653,2006,directo,0.419,Q2 - medio bajo,0.064
+WC-2006,2006,Germany,T-03,Argentina,ARG,CONMEBOL,0,Cuartos de final,3,0,5,3,2,0,11,3,8,11,2.2,ARG,5869.38028970204,2006,39.622,2006,directo,0.415,Q2 - medio bajo,0.278
+WC-2006,2006,Germany,T-28,England,ENG,UEFA,0,Cuartos de final,3,0,5,3,2,0,6,2,4,11,2.2,GBR,44695.161023424,2006,,,aproximado (solo PIB per cápita),3.158,Q4 - más alto,
+WC-2006,2006,Germany,T-81,Ukraine,UKR,UEFA,0,Cuartos de final,3,0,5,2,1,2,5,7,-2,7,1.4,UKR,2366.494140625,2006,47.279,2006,directo,0.167,Q1 - más bajo,0.148
+WC-2006,2006,Germany,T-73,Spain,ESP,UEFA,0,Octavos de final,2,0,4,3,0,1,9,4,5,9,2.25,ESP,28421.686527407,2006,44.397,2006,directo,2.008,Q3 - medio alto,0.203
+WC-2006,2006,Germany,T-75,Switzerland,CHE,UEFA,0,Octavos de final,2,0,4,2,2,0,4,0,4,8,2.0,CHE,59910.293405504,2006,7.484,2006,directo,4.233,Q4 - más alto,1.069
+WC-2006,2006,Germany,T-48,Netherlands,NLD,UEFA,0,Octavos de final,2,0,4,2,1,1,3,2,1,7,1.75,NLD,45123.5432406426,2006,16.346,2006,directo,3.188,Q4 - más alto,0.428
+WC-2006,2006,Germany,T-25,Ecuador,ECU,CONMEBOL,0,Octavos de final,2,0,4,2,0,2,5,4,1,6,1.5,ECU,3243.67010359339,2006,14.086,2006,directo,0.229,Q1 - más bajo,0.426
+WC-2006,2006,Germany,T-32,Ghana,GHA,CAF,0,Octavos de final,2,0,4,2,0,2,4,6,-2,6,1.5,GHA,906.441027564887,2006,23.041,2006,directo,0.064,Q1 - más bajo,0.26
+WC-2006,2006,Germany,T-74,Sweden,SWE,UEFA,0,Octavos de final,2,0,4,1,2,1,3,4,-1,5,1.25,SWE,46531.3762240485,2006,9.081,2006,directo,3.288,Q4 - más alto,0.551
+WC-2006,2006,Germany,T-04,Australia,AUS,AFC,0,Octavos de final,2,0,4,1,1,2,5,6,-1,4,1.0,AUS,36658.8243476122,2006,20.451,2006,directo,2.59,Q4 - más alto,0.196
+WC-2006,2006,Germany,T-46,Mexico,MEX,CONCACAF,0,Octavos de final,2,0,4,1,1,2,5,5,0,4,1.0,MEX,9512.63575346699,2006,107.254,2006,directo,0.672,Q2 - medio bajo,0.037
+WC-2006,2006,Germany,T-71,South Korea,KOR,AFC,0,Fase de grupos,1,0,3,1,1,1,3,4,-1,4,1.333,KOR,22609.7059431449,2006,48.438,2006,directo,1.598,Q3 - medio alto,0.083
+WC-2006,2006,Germany,T-20,Czech Republic,CZE,UEFA,0,Fase de grupos,1,0,3,1,0,2,3,4,-1,3,1.0,CZE,15259.0788162004,2006,10.239,2006,directo,1.078,Q3 - medio alto,0.293
+WC-2006,2006,Germany,T-42,Ivory Coast,CIV,CAF,0,Fase de grupos,1,0,3,1,0,2,5,6,-1,3,1.0,CIV,1230.43056838584,2006,20.547,2006,directo,0.087,Q1 - más bajo,0.146
+WC-2006,2006,Germany,T-55,Paraguay,PRY,CONMEBOL,0,Fase de grupos,1,0,3,1,0,2,2,2,0,3,1.0,PRY,2439.43124694576,2006,5.505,2006,directo,0.172,Q1 - más bajo,0.545
+WC-2006,2006,Germany,T-57,Poland,POL,UEFA,0,Fase de grupos,1,0,3,1,0,2,2,4,-2,3,1.0,POL,9068.85528307627,2006,38.141,2006,directo,0.641,Q2 - medio bajo,0.079
+WC-2006,2006,Germany,T-02,Angola,AGO,CAF,0,Fase de grupos,1,0,3,0,2,1,1,2,-1,2,0.667,AGO,2930.44428606516,2006,20.015,2006,directo,0.207,Q1 - más bajo,0.1
+WC-2006,2006,Germany,T-18,Croatia,HRV,UEFA,0,Fase de grupos,1,0,3,0,2,1,2,3,-1,2,0.667,HRV,11501.2327422844,2006,4.311,2006,directo,0.813,Q2 - medio bajo,0.464
+WC-2006,2006,Germany,T-38,Iran,IRN,AFC,0,Fase de grupos,1,0,3,0,1,2,2,6,-4,1,0.333,IRN,3618.91601364428,2006,73.393,2006,directo,0.256,Q2 - medio bajo,0.014
+WC-2006,2006,Germany,T-44,Japan,JPN,AFC,0,Fase de grupos,1,0,3,0,1,2,2,7,-5,1,0.333,JPN,36354.4271646349,2006,127.854,2006,directo,2.569,Q3 - medio alto,0.008
+WC-2006,2006,Germany,T-63,Saudi Arabia,SAU,AFC,0,Fase de grupos,1,0,3,0,1,2,2,7,-5,1,0.333,SAU,17563.6145370639,2006,21.459,2006,directo,1.241,Q3 - medio alto,0.047
+WC-2006,2006,Germany,T-78,Trinidad and Tobago,TTO,CONCACAF,0,Fase de grupos,1,0,3,0,1,2,0,4,-4,1,0.333,TTO,14152.6607422113,2006,1.298,2006,directo,1.0,Q2 - medio bajo,0.77
+WC-2006,2006,Germany,T-79,Tunisia,TUN,CAF,0,Fase de grupos,1,0,3,0,1,2,3,6,-3,1,0.333,TUN,3322.56933570096,2006,10.346,2006,directo,0.235,Q1 - más bajo,0.097
+WC-2006,2006,Germany,T-83,United States,USA,CONCACAF,0,Fase de grupos,1,0,3,0,1,2,2,6,-4,1,0.333,USA,46301.9876485519,2006,298.38,2006,directo,3.272,Q4 - más alto,0.003
+WC-2006,2006,Germany,T-17,Costa Rica,CRI,CONCACAF,0,Fase de grupos,1,0,3,0,0,3,3,9,-6,0,0.0,CRI,5256.59641275583,2006,4.321,2006,directo,0.371,Q2 - medio bajo,0.0
+WC-2006,2006,Germany,T-67,Serbia and Montenegro,SCG,UEFA,0,Fase de grupos,1,0,3,0,0,3,2,10,-8,0,0.0,,,,,,estado histórico sin equivalente,,,
+WC-2006,2006,Germany,T-77,Togo,TGO,CAF,0,Fase de grupos,1,0,3,0,0,3,1,6,-5,0,0.0,TGO,596.249203137762,2006,5.57,2006,directo,0.042,Q1 - más bajo,0.0
+WC-2010,2010,South Africa,T-73,Spain,ESP,UEFA,0,Campeón,6,1,7,6,0,1,8,2,6,18,2.571,ESP,30658.7422282912,2010,46.577,2010,directo,1.359,Q3 - medio alto,0.386
+WC-2010,2010,South Africa,T-48,Netherlands,NLD,UEFA,0,Final,5,0,7,6,0,1,12,6,6,18,2.571,NLD,51305.7338533973,2010,16.615,2010,directo,2.275,Q4 - más alto,1.083
+WC-2010,2010,South Africa,T-31,Germany,DEU,UEFA,0,Semifinal,4,0,7,5,0,2,16,5,11,15,2.143,DEU,42396.9665976293,2010,81.777,2010,directo,1.88,Q4 - más alto,0.183
+WC-2010,2010,South Africa,T-84,Uruguay,URY,CONMEBOL,0,Semifinal,4,0,7,3,2,2,11,8,3,11,1.571,URY,12641.0576849008,2010,3.319,2010,directo,0.561,Q2 - medio bajo,3.314
+WC-2010,2010,South Africa,T-03,Argentina,ARG,CONMEBOL,0,Cuartos de final,3,0,5,4,0,1,10,6,4,12,2.4,ARG,10260.1313108254,2010,41.289,2010,directo,0.455,Q2 - medio bajo,0.291
+WC-2010,2010,South Africa,T-09,Brazil,BRA,CONMEBOL,0,Cuartos de final,3,0,5,3,1,1,9,4,5,10,2.0,BRA,11403.2821278747,2010,193.702,2010,directo,0.506,Q2 - medio bajo,0.052
+WC-2010,2010,South Africa,T-32,Ghana,GHA,CAF,0,Cuartos de final,3,0,5,2,2,1,5,4,1,8,1.6,GHA,1263.89251760539,2010,25.475,2010,directo,0.056,Q1 - más bajo,0.314
+WC-2010,2010,South Africa,T-55,Paraguay,PRY,CONMEBOL,0,Cuartos de final,3,0,5,1,3,1,3,2,1,6,1.2,PRY,4750.96273669322,2010,5.738,2010,directo,0.211,Q1 - más bajo,1.046
+WC-2010,2010,South Africa,T-44,Japan,JPN,AFC,0,Octavos de final,2,0,4,2,1,1,4,2,2,7,1.75,JPN,45378.1378109399,2010,128.07,2010,directo,2.012,Q4 - más alto,0.055
+WC-2010,2010,South Africa,T-13,Chile,CHL,CONMEBOL,0,Octavos de final,2,0,4,2,0,2,3,5,-2,6,1.5,CHL,12632.8704724192,2010,17.181,2010,directo,0.56,Q2 - medio bajo,0.349
+WC-2010,2010,South Africa,T-28,England,ENG,UEFA,0,Octavos de final,2,0,4,1,2,1,3,5,-2,5,1.25,GBR,39778.3220528565,2010,,,aproximado (solo PIB per cápita),1.764,Q3 - medio alto,
+WC-2010,2010,South Africa,T-58,Portugal,PRT,UEFA,0,Octavos de final,2,0,4,1,2,1,7,1,6,5,1.25,PRT,22551.935098809,2010,10.573,2010,directo,1.0,Q2 - medio bajo,0.473
+WC-2010,2010,South Africa,T-83,United States,USA,CONCACAF,0,Octavos de final,2,0,4,1,2,1,5,5,0,5,1.25,USA,48642.6312088213,2010,309.378,2010,directo,2.157,Q4 - más alto,0.016
+WC-2010,2010,South Africa,T-46,Mexico,MEX,CONCACAF,0,Octavos de final,2,0,4,1,1,2,4,5,-1,4,1.0,MEX,9728.80078307432,2010,113.624,2010,directo,0.431,Q2 - medio bajo,0.035
+WC-2010,2010,South Africa,T-68,Slovakia,SVK,UEFA,0,Octavos de final,2,0,4,1,1,2,5,7,-2,4,1.0,SVK,16899.448680529,2010,5.391,2010,directo,0.749,Q2 - medio bajo,0.742
+WC-2010,2010,South Africa,T-71,South Korea,KOR,AFC,0,Octavos de final,2,0,4,1,1,2,6,8,-2,4,1.0,KOR,24071.2620526362,2010,49.554,2010,directo,1.067,Q3 - medio alto,0.081
+WC-2010,2010,South Africa,T-04,Australia,AUS,AFC,0,Fase de grupos,1,0,3,1,1,1,3,6,-3,4,1.333,AUS,52313.8939041213,2010,22.032,2010,directo,2.32,Q4 - más alto,0.182
+WC-2010,2010,South Africa,T-42,Ivory Coast,CIV,CAF,0,Fase de grupos,1,0,3,1,1,1,4,3,1,4,1.333,CIV,1553.54887048143,2010,22.488,2010,directo,0.069,Q1 - más bajo,0.178
+WC-2010,2010,South Africa,T-69,Slovenia,SVN,UEFA,0,Fase de grupos,1,0,3,1,1,1,3,3,0,4,1.333,SVN,23329.8417691156,2010,2.049,2010,directo,1.034,Q3 - medio alto,1.952
+WC-2010,2010,South Africa,T-70,South Africa,ZAF,CAF,1,Fase de grupos,1,0,3,1,1,1,3,5,-2,4,1.333,ZAF,7973.47195771517,2010,52.344,2010,directo,0.354,Q2 - medio bajo,0.076
+WC-2010,2010,South Africa,T-75,Switzerland,CHE,UEFA,0,Fase de grupos,1,0,3,1,1,1,1,1,0,4,1.333,CHE,77956.1262043942,2010,7.825,2010,directo,3.457,Q4 - más alto,0.511
+WC-2010,2010,South Africa,T-22,Denmark,DNK,UEFA,0,Fase de grupos,1,0,3,1,0,2,3,6,-3,3,1.0,DNK,58104.5445594981,2010,5.548,2010,directo,2.576,Q4 - más alto,0.541
+WC-2010,2010,South Africa,T-33,Greece,GRC,UEFA,0,Fase de grupos,1,0,3,1,0,2,2,5,-3,3,1.0,GRC,26653.0488008626,2010,11.121,2010,directo,1.182,Q3 - medio alto,0.27
+WC-2010,2010,South Africa,T-49,New Zealand,NZL,OFC,0,Fase de grupos,1,0,3,0,3,0,2,2,0,3,1.0,NZL,33761.9009639947,2010,4.351,2010,directo,1.497,Q3 - medio alto,0.689
+WC-2010,2010,South Africa,T-66,Serbia,SRB,UEFA,0,Fase de grupos,1,0,3,1,0,2,2,3,-1,3,1.0,SRB,5970.92660940072,2010,7.291,2010,directo,0.265,Q1 - más bajo,0.411
+WC-2010,2010,South Africa,T-41,Italy,ITA,UEFA,0,Fase de grupos,1,0,3,0,2,1,4,5,-1,2,0.667,ITA,35856.8625485539,2010,59.819,2010,directo,1.59,Q3 - medio alto,0.033
+WC-2010,2010,South Africa,T-01,Algeria,DZA,CAF,0,Fase de grupos,1,0,3,0,1,2,0,2,-2,1,0.333,DZA,4912.78585503672,2010,36.188,2010,directo,0.218,Q1 - más bajo,0.028
+WC-2010,2010,South Africa,T-30,France,FRA,UEFA,0,Fase de grupos,1,0,3,0,1,2,1,4,-3,1,0.333,FRA,40694.8211697025,2010,65.026,2010,directo,1.804,Q4 - más alto,0.015
+WC-2010,2010,South Africa,T-35,Honduras,HND,CONCACAF,0,Fase de grupos,1,0,3,0,1,2,0,3,-3,1,0.333,HND,1893.32722662035,2010,8.366,2010,directo,0.084,Q1 - más bajo,0.12
+WC-2010,2010,South Africa,T-50,Nigeria,NGA,CAF,0,Fase de grupos,1,0,3,0,1,2,3,5,-2,1,0.333,NGA,2202.25672957344,2010,166.643,2010,directo,0.098,Q1 - más bajo,0.006
+WC-2010,2010,South Africa,T-11,Cameroon,CMR,CAF,0,Fase de grupos,1,0,3,0,0,3,2,5,-3,0,0.0,CMR,1398.58702025047,2010,19.668,2010,directo,0.062,Q1 - más bajo,0.0
+WC-2010,2010,South Africa,T-51,North Korea,PRK,AFC,0,Fase de grupos,1,0,3,0,0,3,1,12,-11,0,0.0,PRK,,,24.987,2010,sin dato en el Banco Mundial,,,0.0
+WC-2014,2014,Brazil,T-31,Germany,DEU,UEFA,0,Campeón,6,1,7,6,1,0,18,4,14,19,2.714,DEU,48959.5991203133,2014,80.982,2014,directo,3.41,Q4 - más alto,0.235
+WC-2014,2014,Brazil,T-03,Argentina,ARG,CONMEBOL,0,Final,5,0,7,5,1,1,8,4,4,16,2.286,ARG,12233.1444119186,2014,43.024,2014,directo,0.852,Q2 - medio bajo,0.372
+WC-2014,2014,Brazil,T-48,Netherlands,NLD,UEFA,0,Semifinal,4,0,7,5,2,0,15,4,11,17,2.429,NLD,53457.2234864322,2014,16.865,2014,directo,3.723,Q4 - más alto,1.008
+WC-2014,2014,Brazil,T-09,Brazil,BRA,CONMEBOL,1,Semifinal,4,0,7,3,2,2,11,14,-3,11,1.571,BRA,12274.9939689363,2014,200.085,2014,directo,0.855,Q2 - medio bajo,0.055
+WC-2014,2014,Brazil,T-06,Belgium,BEL,UEFA,0,Cuartos de final,3,0,5,4,0,1,6,3,3,12,2.4,BEL,47995.7786961339,2014,11.209,2014,directo,3.343,Q4 - más alto,1.071
+WC-2014,2014,Brazil,T-16,Colombia,COL,CONMEBOL,0,Cuartos de final,3,0,5,4,0,1,12,4,8,12,2.4,COL,8187.20824890084,2014,46.565,2014,directo,0.57,Q2 - medio bajo,0.258
+WC-2014,2014,Brazil,T-30,France,FRA,UEFA,0,Cuartos de final,3,0,5,3,1,1,10,3,7,10,2.0,FRA,43148.0459288416,2014,66.312,2014,directo,3.005,Q4 - más alto,0.151
+WC-2014,2014,Brazil,T-17,Costa Rica,CRI,CONCACAF,0,Cuartos de final,3,0,5,2,3,0,5,2,3,9,1.8,CRI,10911.4978703456,2014,4.767,2014,directo,0.76,Q2 - medio bajo,1.888
+WC-2014,2014,Brazil,T-13,Chile,CHL,CONMEBOL,0,Octavos de final,2,0,4,2,1,1,6,4,2,7,1.75,CHL,14529.6767206336,2014,17.864,2014,directo,1.012,Q3 - medio alto,0.392
+WC-2014,2014,Brazil,T-46,Mexico,MEX,CONCACAF,0,Octavos de final,2,0,4,2,1,1,5,3,2,7,1.75,MEX,11391.3773503964,2014,119.784,2014,directo,0.793,Q2 - medio bajo,0.058
+WC-2014,2014,Brazil,T-75,Switzerland,CHE,UEFA,0,Octavos de final,2,0,4,2,0,2,7,7,0,6,1.5,CHE,90511.6484558843,2014,8.189,2014,directo,6.304,Q4 - más alto,0.733
+WC-2014,2014,Brazil,T-84,Uruguay,URY,CONMEBOL,0,Octavos de final,2,0,4,2,0,2,4,6,-2,6,1.5,URY,18322.4276767157,2014,3.356,2014,directo,1.276,Q3 - medio alto,1.788
+WC-2014,2014,Brazil,T-33,Greece,GRC,UEFA,0,Octavos de final,2,0,4,1,2,1,3,5,-2,5,1.25,GRC,21474.7257123892,2014,10.892,2014,directo,1.496,Q3 - medio alto,0.459
+WC-2014,2014,Brazil,T-01,Algeria,DZA,CAF,0,Octavos de final,2,0,4,1,1,2,7,7,0,4,1.0,DZA,6094.69392314956,2014,39.205,2014,directo,0.424,Q1 - más bajo,0.102
+WC-2014,2014,Brazil,T-50,Nigeria,NGA,CAF,0,Octavos de final,2,0,4,1,1,2,3,5,-2,4,1.0,NGA,3088.72131316169,2014,185.897,2014,directo,0.215,Q1 - más bajo,0.022
+WC-2014,2014,Brazil,T-83,United States,USA,CONCACAF,0,Octavos de final,2,0,4,1,1,2,5,6,-1,4,1.0,USA,55153.3940182967,2014,319.258,2014,directo,3.841,Q4 - más alto,0.013
+WC-2014,2014,Brazil,T-25,Ecuador,ECU,CONMEBOL,0,Fase de grupos,1,0,3,1,1,1,3,3,0,4,1.333,ECU,6405.79979300441,2014,16.035,2014,directo,0.446,Q2 - medio bajo,0.249
+WC-2014,2014,Brazil,T-58,Portugal,PRT,UEFA,0,Fase de grupos,1,0,3,1,1,1,4,7,-3,4,1.333,PRT,22120.6850127107,2014,10.401,2014,directo,1.541,Q3 - medio alto,0.385
+WC-2014,2014,Brazil,T-08,Bosnia and Herzegovina,BIH,UEFA,0,Fase de grupos,1,0,3,1,0,2,4,4,0,3,1.0,BIH,5206.06573475132,2014,3.565,2014,directo,0.363,Q1 - más bajo,0.842
+WC-2014,2014,Brazil,T-18,Croatia,HRV,UEFA,0,Fase de grupos,1,0,3,1,0,2,6,6,0,3,1.0,HRV,14186.7712230471,2014,4.202,2014,directo,0.988,Q2 - medio bajo,0.714
+WC-2014,2014,Brazil,T-41,Italy,ITA,UEFA,0,Fase de grupos,1,0,3,1,0,2,2,3,-1,3,1.0,ITA,36028.3494022349,2014,60.321,2014,directo,2.509,Q3 - medio alto,0.05
+WC-2014,2014,Brazil,T-42,Ivory Coast,CIV,CAF,0,Fase de grupos,1,0,3,1,0,2,4,5,-1,3,1.0,CIV,1991.36539423404,2014,24.527,2014,directo,0.139,Q1 - más bajo,0.122
+WC-2014,2014,Brazil,T-73,Spain,ESP,UEFA,0,Fase de grupos,1,0,3,1,0,2,4,7,-3,3,1.0,ESP,29707.765509467,2014,46.461,2014,directo,2.069,Q3 - medio alto,0.065
+WC-2014,2014,Brazil,T-62,Russia,RUS,UEFA,0,Fase de grupos,1,0,3,0,2,1,2,3,-1,2,0.667,RUS,14055.47265625,2014,144.237,2014,directo,0.979,Q2 - medio bajo,0.014
+WC-2014,2014,Brazil,T-28,England,ENG,UEFA,0,Fase de grupos,1,0,3,0,1,2,2,4,-2,1,0.333,GBR,47746.9810645521,2014,,,aproximado (solo PIB per cápita),3.325,Q4 - más alto,
+WC-2014,2014,Brazil,T-32,Ghana,GHA,CAF,0,Fase de grupos,1,0,3,0,1,2,4,6,-2,1,0.333,GHA,1949.90832923846,2014,28.042,2014,directo,0.136,Q1 - más bajo,0.036
+WC-2014,2014,Brazil,T-38,Iran,IRN,AFC,0,Fase de grupos,1,0,3,0,1,2,1,4,-3,1,0.333,IRN,5672.06372896319,2014,81.502,2014,directo,0.395,Q1 - más bajo,0.012
+WC-2014,2014,Brazil,T-44,Japan,JPN,AFC,0,Fase de grupos,1,0,3,0,1,2,2,6,-4,1,0.333,JPN,39172.8471161948,2014,127.276,2014,directo,2.728,Q3 - medio alto,0.008
+WC-2014,2014,Brazil,T-71,South Korea,KOR,AFC,0,Fase de grupos,1,0,3,0,1,2,3,6,-3,1,0.333,KOR,30667.0912467447,2014,50.747,2014,directo,2.136,Q3 - medio alto,0.02
+WC-2014,2014,Brazil,T-04,Australia,AUS,AFC,0,Fase de grupos,1,0,3,0,0,3,3,9,-6,0,0.0,AUS,62817.2061751737,2014,23.476,2014,directo,4.375,Q4 - más alto,0.0
+WC-2014,2014,Brazil,T-11,Cameroon,CMR,CAF,0,Fase de grupos,1,0,3,0,0,3,1,9,-8,0,0.0,CMR,1649.4433905949,2014,22.06,2014,directo,0.115,Q1 - más bajo,0.0
+WC-2014,2014,Brazil,T-35,Honduras,HND,CONCACAF,0,Fase de grupos,1,0,3,0,0,3,1,8,-7,0,0.0,HND,2179.88171977271,2014,9.063,2014,directo,0.152,Q1 - más bajo,0.0
+WC-2018,2018,Russia,T-30,France,FRA,UEFA,0,Campeón,6,1,7,6,1,0,14,6,8,19,2.714,FRA,41418.1766484844,2018,67.158,2018,directo,2.604,Q3 - medio alto,0.283
+WC-2018,2018,Russia,T-18,Croatia,HRV,UEFA,0,Final,5,0,7,4,2,1,14,9,5,14,2.0,HRV,15460.4560798984,2018,3.989,2018,directo,0.972,Q2 - medio bajo,3.51
+WC-2018,2018,Russia,T-06,Belgium,BEL,UEFA,0,Semifinal,4,0,7,6,0,1,16,6,10,18,2.571,BEL,47487.2100392561,2018,11.427,2018,directo,2.986,Q4 - más alto,1.575
+WC-2018,2018,Russia,T-28,England,ENG,UEFA,0,Semifinal,4,0,7,3,1,3,12,8,4,10,1.429,GBR,43704.3162296687,2018,,,aproximado (solo PIB per cápita),2.748,Q4 - más alto,
+WC-2018,2018,Russia,T-84,Uruguay,URY,CONMEBOL,0,Cuartos de final,3,0,5,4,0,1,7,3,4,12,2.4,URY,19249.9404677501,2018,3.395,2018,directo,1.21,Q3 - medio alto,3.535
+WC-2018,2018,Russia,T-09,Brazil,BRA,CONMEBOL,0,Cuartos de final,3,0,5,3,1,1,8,3,5,10,2.0,BRA,9300.66164923219,2018,206.107,2018,directo,0.585,Q2 - medio bajo,0.049
+WC-2018,2018,Russia,T-74,Sweden,SWE,UEFA,0,Cuartos de final,3,0,5,3,0,2,6,4,2,9,1.8,SWE,54018.4554391861,2018,10.175,2018,directo,3.396,Q4 - más alto,0.885
+WC-2018,2018,Russia,T-62,Russia,RUS,UEFA,1,Cuartos de final,3,0,5,2,2,1,11,7,4,8,1.6,RUS,11211.8876953125,2018,145.398,2018,directo,0.705,Q2 - medio bajo,0.055
+WC-2018,2018,Russia,T-16,Colombia,COL,CONMEBOL,0,Octavos de final,2,0,4,2,1,1,6,3,3,7,1.75,COL,6816.96818309544,2018,49.024,2018,directo,0.429,Q1 - más bajo,0.143
+WC-2018,2018,Russia,T-22,Denmark,DNK,UEFA,0,Octavos de final,2,0,4,1,3,0,3,2,1,6,1.5,DNK,61324.7665045565,2018,5.794,2018,directo,3.856,Q4 - más alto,1.036
+WC-2018,2018,Russia,T-46,Mexico,MEX,CONCACAF,0,Octavos de final,2,0,4,2,0,2,3,6,-3,6,1.5,MEX,10084.7937570364,2018,124.574,2018,directo,0.634,Q2 - medio bajo,0.048
+WC-2018,2018,Russia,T-73,Spain,ESP,UEFA,0,Octavos de final,2,0,4,1,3,0,7,6,1,6,1.5,ESP,30602.4212881113,2018,46.782,2018,directo,1.924,Q3 - medio alto,0.128
+WC-2018,2018,Russia,T-58,Portugal,PRT,UEFA,0,Octavos de final,2,0,4,1,2,1,6,6,0,5,1.25,PRT,23541.1401075289,2018,10.284,2018,directo,1.48,Q3 - medio alto,0.486
+WC-2018,2018,Russia,T-75,Switzerland,CHE,UEFA,0,Octavos de final,2,0,4,1,2,1,5,5,0,5,1.25,CHE,87002.3382293532,2018,8.514,2018,directo,5.47,Q4 - más alto,0.587
+WC-2018,2018,Russia,T-03,Argentina,ARG,CONMEBOL,0,Octavos de final,2,0,4,1,1,2,6,9,-3,4,1.0,ARG,11752.7998922979,2018,44.655,2018,directo,0.739,Q2 - medio bajo,0.09
+WC-2018,2018,Russia,T-44,Japan,JPN,AFC,0,Octavos de final,2,0,4,1,1,2,6,7,-1,4,1.0,JPN,40645.478086519,2018,126.811,2018,directo,2.556,Q3 - medio alto,0.032
+WC-2018,2018,Russia,T-38,Iran,IRN,AFC,0,Fase de grupos,1,0,3,1,1,1,2,2,0,4,1.333,IRN,4783.01067340237,2018,86.118,2018,directo,0.301,Q1 - más bajo,0.046
+WC-2018,2018,Russia,T-65,Senegal,SEN,CAF,0,Fase de grupos,1,0,3,1,1,1,4,4,0,4,1.333,SEN,1452.55612562445,2018,15.914,2018,directo,0.091,Q1 - más bajo,0.251
+WC-2018,2018,Russia,T-31,Germany,DEU,UEFA,0,Fase de grupos,1,0,3,1,0,2,2,4,-2,3,1.0,DEU,48916.1686612154,2018,82.906,2018,directo,3.076,Q4 - más alto,0.036
+WC-2018,2018,Russia,T-50,Nigeria,NGA,CAF,0,Fase de grupos,1,0,3,1,0,2,3,4,-1,3,1.0,NGA,2057.87944554011,2018,204.939,2018,directo,0.129,Q1 - más bajo,0.015
+WC-2018,2018,Russia,T-56,Peru,PER,CONMEBOL,0,Fase de grupos,1,0,3,1,0,2,2,2,0,3,1.0,PER,6978.49121548627,2018,31.898,2018,directo,0.439,Q1 - más bajo,0.094
+WC-2018,2018,Russia,T-57,Poland,POL,UEFA,0,Fase de grupos,1,0,3,1,0,2,2,5,-3,3,1.0,POL,15658.210586693,2018,37.975,2018,directo,0.984,Q2 - medio bajo,0.079
+WC-2018,2018,Russia,T-63,Saudi Arabia,SAU,AFC,0,Fase de grupos,1,0,3,1,0,2,2,7,-5,3,1.0,SAU,29360.0658968566,2018,30.196,2018,directo,1.846,Q3 - medio alto,0.099
+WC-2018,2018,Russia,T-66,Serbia,SRB,UEFA,0,Fase de grupos,1,0,3,1,0,2,2,4,-2,3,1.0,SRB,7559.86165747394,2018,6.983,2018,directo,0.475,Q2 - medio bajo,0.43
+WC-2018,2018,Russia,T-71,South Korea,KOR,AFC,0,Fase de grupos,1,0,3,1,0,2,3,3,0,3,1.0,KOR,35363.9508228687,2018,51.585,2018,directo,2.223,Q3 - medio alto,0.058
+WC-2018,2018,Russia,T-79,Tunisia,TUN,CAF,0,Fase de grupos,1,0,3,1,0,2,5,8,-3,3,1.0,TUN,3628.10366464236,2018,11.766,2018,directo,0.228,Q1 - más bajo,0.255
+WC-2018,2018,Russia,T-04,Australia,AUS,AFC,0,Fase de grupos,1,0,3,0,1,2,2,5,-3,1,0.333,AUS,57410.1737346009,2018,24.963,2018,directo,3.61,Q4 - más alto,0.04
+WC-2018,2018,Russia,T-17,Costa Rica,CRI,CONCACAF,0,Fase de grupos,1,0,3,0,1,2,2,5,-3,1,0.333,CRI,12620.0207321581,2018,4.958,2018,directo,0.793,Q2 - medio bajo,0.202
+WC-2018,2018,Russia,T-37,Iceland,ISL,UEFA,0,Fase de grupos,1,0,3,0,1,2,2,5,-3,1,0.333,ISL,75633.8651351915,2018,0.353,2018,directo,4.755,Q4 - más alto,2.833
+WC-2018,2018,Russia,T-47,Morocco,MAR,CAF,0,Fase de grupos,1,0,3,0,1,2,2,4,-2,1,0.333,MAR,3501.69799804688,2018,35.84,2018,directo,0.22,Q1 - más bajo,0.028
+WC-2018,2018,Russia,T-26,Egypt,EGY,CAF,0,Fase de grupos,1,0,3,0,0,3,2,6,-4,0,0.0,EGY,2484.70315630508,2018,105.682,2018,directo,0.156,Q1 - más bajo,0.0
+WC-2018,2018,Russia,T-54,Panama,PAN,CONCACAF,0,Fase de grupos,1,0,3,0,0,3,2,11,-9,0,0.0,PAN,16151.3273478476,2018,4.168,2018,directo,1.016,Q3 - medio alto,0.0
+WC-2022,2022,Qatar,T-03,Argentina,ARG,CONMEBOL,0,Campeón,6,1,7,4,2,1,15,8,7,14,2.0,ARG,13962.1894087223,2022,45.408,2022,directo,0.508,Q2 - medio bajo,0.308
+WC-2022,2022,Qatar,T-30,France,FRA,UEFA,0,Final,5,0,7,5,1,1,16,8,8,16,2.286,FRA,40988.6396406579,2022,68.184,2022,directo,1.492,Q3 - medio alto,0.235
+WC-2022,2022,Qatar,T-47,Morocco,MAR,CAF,0,Semifinal,4,0,7,3,2,2,6,5,1,11,1.571,MAR,3463.1376953125,2022,37.329,2022,directo,0.126,Q1 - más bajo,0.295
+WC-2022,2022,Qatar,T-18,Croatia,HRV,UEFA,0,Semifinal,4,0,7,2,4,1,8,7,1,10,1.429,HRV,18465.531473659,2022,3.856,2022,directo,0.672,Q2 - medio bajo,2.593
+WC-2022,2022,Qatar,T-48,Netherlands,NLD,UEFA,0,Cuartos de final,3,0,5,3,2,0,10,4,6,11,2.2,NLD,59123.318556487,2022,17.701,2022,directo,2.152,Q4 - más alto,0.621
+WC-2022,2022,Qatar,T-09,Brazil,BRA,CONMEBOL,0,Cuartos de final,3,0,5,3,1,1,8,3,5,10,2.0,BRA,9281.33334441234,2022,210.306,2022,directo,0.338,Q1 - más bajo,0.048
+WC-2022,2022,Qatar,T-28,England,ENG,UEFA,0,Cuartos de final,3,0,5,3,1,1,13,4,9,10,2.0,GBR,47034.7795621476,2022,,,aproximado (solo PIB per cápita),1.712,Q3 - medio alto,
+WC-2022,2022,Qatar,T-58,Portugal,PRT,UEFA,0,Cuartos de final,3,0,5,3,0,2,12,6,6,9,1.8,PRT,24620.5197587181,2022,10.434,2022,directo,0.896,Q2 - medio bajo,0.863
+WC-2022,2022,Qatar,T-44,Japan,JPN,AFC,0,Octavos de final,2,0,4,2,1,1,5,4,1,7,1.75,JPN,35548.2645222433,2022,125.125,2022,directo,1.294,Q3 - medio alto,0.056
+WC-2022,2022,Qatar,T-04,Australia,AUS,AFC,0,Octavos de final,2,0,4,2,0,2,4,6,-2,6,1.5,AUS,65169.5191118657,2022,26.019,2022,directo,2.372,Q4 - más alto,0.231
+WC-2022,2022,Qatar,T-65,Senegal,SEN,CAF,0,Octavos de final,2,0,4,2,0,2,5,7,-2,6,1.5,SEN,1574.0281059306,2022,17.651,2022,directo,0.057,Q1 - más bajo,0.34
+WC-2022,2022,Qatar,T-75,Switzerland,CHE,UEFA,0,Octavos de final,2,0,4,2,0,2,5,9,-4,6,1.5,CHE,97809.095567203,2022,8.777,2022,directo,3.561,Q4 - más alto,0.684
+WC-2022,2022,Qatar,T-73,Spain,ESP,UEFA,0,Octavos de final,2,0,4,1,2,1,9,3,6,5,1.25,ESP,30319.4987196616,2022,47.786,2022,directo,1.104,Q3 - medio alto,0.105
+WC-2022,2022,Qatar,T-83,United States,USA,CONCACAF,0,Octavos de final,2,0,4,1,2,1,3,4,-1,5,1.25,USA,78008.6895811877,2022,333.996,2022,directo,2.84,Q4 - más alto,0.015
+WC-2022,2022,Qatar,T-57,Poland,POL,UEFA,0,Octavos de final,2,0,4,1,1,2,3,5,-2,4,1.0,POL,18891.2121169279,2022,36.822,2022,directo,0.688,Q2 - medio bajo,0.109
+WC-2022,2022,Qatar,T-71,South Korea,KOR,AFC,0,Octavos de final,2,0,4,1,1,2,5,8,-3,4,1.0,KOR,34822.4048404971,2022,51.673,2022,directo,1.268,Q3 - medio alto,0.077
+WC-2022,2022,Qatar,T-06,Belgium,BEL,UEFA,0,Fase de grupos,1,0,3,1,1,1,1,2,-1,4,1.333,BEL,50639.0264882739,2022,11.68,2022,directo,1.843,Q4 - más alto,0.342
+WC-2022,2022,Qatar,T-11,Cameroon,CMR,CAF,0,Fase de grupos,1,0,3,1,1,1,4,4,0,4,1.333,CMR,1604.87726954895,2022,27.633,2022,directo,0.058,Q1 - más bajo,0.145
+WC-2022,2022,Qatar,T-25,Ecuador,ECU,CONMEBOL,0,Fase de grupos,1,0,3,1,1,1,4,3,1,4,1.333,ECU,6515.58528418336,2022,17.824,2022,directo,0.237,Q1 - más bajo,0.224
+WC-2022,2022,Qatar,T-31,Germany,DEU,UEFA,0,Fase de grupos,1,0,3,1,1,1,6,5,1,4,1.333,DEU,50506.5179638543,2022,83.178,2022,directo,1.839,Q3 - medio alto,0.048
+WC-2022,2022,Qatar,T-46,Mexico,MEX,CONCACAF,0,Fase de grupos,1,0,3,1,1,1,2,3,-1,4,1.333,MEX,11405.7940469896,2022,128.613,2022,directo,0.415,Q2 - medio bajo,0.031
+WC-2022,2022,Qatar,T-79,Tunisia,TUN,CAF,0,Fase de grupos,1,0,3,1,1,1,1,1,0,4,1.333,TUN,3707.29283414381,2022,12.119,2022,directo,0.135,Q1 - más bajo,0.33
+WC-2022,2022,Qatar,T-84,Uruguay,URY,CONMEBOL,0,Fase de grupos,1,0,3,1,1,1,2,2,0,4,1.333,URY,21009.2883798725,2022,3.391,2022,directo,0.765,Q2 - medio bajo,1.18
+WC-2022,2022,Qatar,T-17,Costa Rica,CRI,CONCACAF,0,Fase de grupos,1,0,3,1,0,2,3,11,-8,3,1.0,CRI,13971.7649991294,2022,5.082,2022,directo,0.509,Q2 - medio bajo,0.59
+WC-2022,2022,Qatar,T-32,Ghana,GHA,CAF,0,Fase de grupos,1,0,3,1,0,2,5,7,-2,3,1.0,GHA,2229.89122654479,2022,33.149,2022,directo,0.081,Q1 - más bajo,0.091
+WC-2022,2022,Qatar,T-38,Iran,IRN,AFC,0,Fase de grupos,1,0,3,1,0,2,4,7,-3,3,1.0,IRN,4721.20437099984,2022,89.524,2022,directo,0.172,Q1 - más bajo,0.034
+WC-2022,2022,Qatar,T-63,Saudi Arabia,SAU,AFC,0,Fase de grupos,1,0,3,1,0,2,3,5,-2,3,1.0,SAU,38510.2276211037,2022,32.175,2022,directo,1.402,Q3 - medio alto,0.093
+WC-2022,2022,Qatar,T-22,Denmark,DNK,UEFA,0,Fase de grupos,1,0,3,0,1,2,1,3,-2,1,0.333,DNK,67781.0940939514,2022,5.903,2022,directo,2.467,Q4 - más alto,0.169
+WC-2022,2022,Qatar,T-66,Serbia,SRB,UEFA,0,Fase de grupos,1,0,3,0,1,2,5,8,-3,1,0.333,SRB,10024.8191112596,2022,6.664,2022,directo,0.365,Q2 - medio bajo,0.15
+WC-2022,2022,Qatar,T-85,Wales,WAL,UEFA,0,Fase de grupos,1,0,3,0,1,2,1,6,-5,1,0.333,GBR,47034.7795621476,2022,,,aproximado (solo PIB per cápita),1.712,Q3 - medio alto,
+WC-2022,2022,Qatar,T-12,Canada,CAN,CONCACAF,0,Fase de grupos,1,0,3,0,0,3,2,7,-5,0,0.0,CAN,56496.9275340663,2022,38.95,2022,directo,2.057,Q4 - más alto,0.0
+WC-2022,2022,Qatar,T-59,Qatar,QAT,AFC,1,Fase de grupos,1,0,3,0,0,3,1,7,-6,0,0.0,QAT,88701.463352273,2022,2.657,2022,directo,3.229,Q4 - más alto,0.0

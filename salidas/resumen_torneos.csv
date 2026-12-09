@@ -1,0 +1,17 @@
+﻿id_torneo,anio,rama,pais_sede,campeon,cantidad_equipos,partidos,goles_totales,promedio_goles_partido,definiciones_por_penales,pib_pc_mediano_participantes,poblacion_total_participantes_millones,participantes_con_dato_economico,campeon_pib_relativo_mundial,campeon_nivel_economico_mundial
+WC-1962,1962,masculino,Chile,Brazil,16,32,89,2.78,0,678.58,270.31,11,0.369,Q1 - más bajo
+WC-1966,1966,masculino,England,England,16,32,89,2.78,0,915.63,347.08,13,2.17,Q4 - más alto
+WC-1970,1970,masculino,Mexico,Brazil,16,32,95,2.97,0,1438.74,284.52,12,0.308,Q1 - más bajo
+WC-1974,1974,masculino,West Germany,West Germany,16,38,97,2.55,0,3237.23,304.23,12,1.748,Q3 - medio alto
+WC-1978,1978,masculino,Argentina,Argentina,16,38,102,2.68,0,4353.33,489.85,15,0.754,Q2 - medio bajo
+WC-1982,1982,masculino,Spain,Italy,24,52,146,2.81,1,6364.98,442.95,20,1.19,Q3 - medio alto
+WC-1986,1986,masculino,Mexico,Argentina,24,52,132,2.54,3,3649.01,615.31,22,0.942,Q2 - medio bajo
+WC-1990,1990,masculino,Italy,West Germany,24,52,115,2.21,4,14031.3,748.14,21,1.595,Q4 - más alto
+WC-1994,1994,masculino,United States,Brazil,24,52,141,2.71,3,10667.95,1210.28,24,0.309,Q2 - medio bajo
+WC-1998,1998,masculino,France,France,32,64,171,2.67,3,8218.99,1425.15,31,3.026,Q3 - medio alto
+WC-2002,2002,masculino,"Korea, Japan",Brazil,32,64,161,2.52,2,7101.3,2861.21,32,0.402,Q2 - medio bajo
+WC-2006,2006,masculino,Germany,Italy,32,64,147,2.3,4,14152.66,1420.43,31,2.37,Q3 - medio alto
+WC-2010,2010,masculino,South Africa,Spain,32,64,145,2.27,2,22551.94,1564.01,31,1.359,Q3 - medio alto
+WC-2014,2014,masculino,Brazil,Germany,32,64,171,2.67,4,14358.22,1826.17,32,3.41,Q4 - más alto
+WC-2018,2018,masculino,Russia,France,32,64,169,2.64,4,15904.77,1600.33,32,2.604,Q3 - medio alto
+WC-2022,2022,masculino,Qatar,Argentina,32,64,172,2.69,5,27470.01,1539.61,32,0.508,Q2 - medio bajo
