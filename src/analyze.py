@@ -4,6 +4,7 @@ from pathlib import Path
 import pandas as pd
 from matplotlib.backends.backend_agg import FigureCanvasAgg
 from matplotlib.figure import Figure
+from matplotlib.patches import Patch
 
 from src.transform import NIVELES_ECONOMICOS
 
@@ -26,13 +27,17 @@ def analizar_campeones(torneos, carpeta):
     eje.set(title="PIB per cápita de los campeones frente a su torneo",
             xlabel="Año del Mundial", ylabel="PIB per cápita / mediana de participantes")
     eje.tick_params(axis="x", labelrotation=45)
-    eje.legend()
+    manejadores, etiquetas = eje.get_legend_handles_labels()
+    manejadores += [Patch(color="#007d73"), Patch(color="#c46b20")]
+    etiquetas += ["Campeón por encima de la mediana", "Campeón por debajo de la mediana"]
+    eje.legend(manejadores, etiquetas, loc="upper left")
     guardar_grafico(figura, carpeta, "01_campeones.png")
 
     tabla = torneos[["anio", "campeon", columna]].rename(columns={
         "anio": "Mundial", "campeon": "Campeón", columna: "PIB relativo",
     }).round(3).fillna("Sin dato")
-    return ricos, len(medidos), tabla
+    por_debajo = medidos.loc[medidos[columna].le(1), "campeon"].value_counts()
+    return ricos, len(medidos), tabla, por_debajo
 
 
 def analizar_semifinalistas(selecciones, carpeta):
@@ -78,11 +83,22 @@ def analizar_costa_rica(selecciones, carpeta):
 def generar_informe(carpeta: Path) -> None:
     selecciones = pd.read_csv(carpeta / "selecciones_mundial.csv")
     torneos = pd.read_csv(carpeta / "resumen_torneos.csv")
-    ricos, campeones_medidos, tabla_campeones = analizar_campeones(torneos, carpeta)
+    ricos, campeones_medidos, tabla_campeones, por_debajo = analizar_campeones(torneos, carpeta)
     semifinales = analizar_semifinalistas(selecciones, carpeta)
     costa_rica = analizar_costa_rica(selecciones, carpeta)
     q1, q4 = semifinales["porcentaje"].iloc[[0, -1]]
     mejor_cr = costa_rica.loc[costa_rica["puntos_por_millon_hab"].idxmax()]
+    segundo_cr = costa_rica.nlargest(2, "puntos_por_millon_hab").iloc[-1]
+    campeones_abajo = " y ".join(f"{pais} ({veces})" for pais, veces in por_debajo.items())
+    porcentajes = semifinales["porcentaje"]
+    creciente = porcentajes.is_monotonic_increasing
+    q2, q3 = porcentajes.iloc[[1, 2]]
+    tendencia_cuartiles = (
+        "El porcentaje sube en cada cuartil." if creciente else
+        f"Sin embargo, la subida no es perfecta: el segundo cuartil ({q2:.1f}%) "
+        f"supera al tercero ({q3:.1f}%), así que la relación es una tendencia general "
+        "y no una regla."
+    )
     comparacion = (costa_rica[["anio", "fase_alcanzada", "puntos", "poblacion_millones",
                                "puntos_por_millon_hab", "puesto", "comparables"]]
                    .set_axis(["Mundial", "Fase", "Puntos", "Población (M)",
@@ -129,7 +145,25 @@ El puesto se calcula por edición y los empates reciben el mismo puesto.
 
 {comparacion.to_markdown(index=False)}
 
-## Conclusiones y limitaciones
+## Conclusiones
+
+1. **La mayoría de campeones fueron países más ricos que la mediana de su Mundial**
+   ({ricos} de {campeones_medidos}). Las excepciones tienen un patrón muy claro: los
+   {campeones_medidos - ricos} campeones por debajo de la mediana son {campeones_abajo}.
+   Las dos potencias sudamericanas son la excepción: ganaron Mundiales siendo economías
+   por debajo de la mediana de su torneo.
+2. **Las selecciones de países más ricos llegan más lejos con mayor frecuencia.**
+   El cuartil más alto llegó a semifinales en el {q4:.1f}% de sus participaciones,
+   frente al {q1:.1f}% del cuartil más bajo. {tendencia_cuartiles}
+3. **Costa Rica tuvo su mejor rendimiento para su tamaño en {mejor_cr["anio"]}**
+   ({mejor_cr["puntos_por_millon_hab"]:.3f} puntos por millón de habitantes), seguido muy de
+   cerca por {segundo_cr["anio"]} ({segundo_cr["puntos_por_millon_hab"]:.3f}, fase alcanzada:
+   {segundo_cr["fase_alcanzada"].lower()}).
+
+Estos resultados muestran **asociaciones, no causas**: los datos no prueban que el
+dinero haga ganar partidos.
+
+## Limitaciones
 
 Los dos recuentos económicos miden resultados distintos: ganar un torneo y alcanzar
 la fase de semifinales. La comparación por cuartiles describe una asociación entre

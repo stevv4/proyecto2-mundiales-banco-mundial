@@ -2,7 +2,7 @@
 
 **Proyecto 2 · BIS08 Estructuras de Datos**
 
-Integrantes: Estiff Moreno y [@stevv4](https://github.com/stevv4).
+Integrantes: Estiff Moreno y Steven Juárez ([@stevv4](https://github.com/stevv4)).
 
 ¿Qué relación se observa entre la economía de los países y el rendimiento de sus
 selecciones en los Mundiales masculinos? El proyecto cruza resultados deportivos

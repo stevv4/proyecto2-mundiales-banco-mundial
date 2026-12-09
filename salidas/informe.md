@@ -68,7 +68,25 @@ El puesto se calcula por edición y los empates reciben el mismo puesto.
 |      2018 | Fase de grupos   |        1 |           4.958 |               0.202 |       13 |            31 |
 |      2022 | Fase de grupos   |        3 |           5.082 |               0.59  |        6 |            30 |
 
-## Conclusiones y limitaciones
+## Conclusiones
+
+1. **La mayoría de campeones fueron países más ricos que la mediana de su Mundial**
+   (9 de 16). Las excepciones tienen un patrón muy claro: los
+   7 campeones por debajo de la mediana son Brazil (4) y Argentina (3).
+   Las dos potencias sudamericanas son la excepción: ganaron Mundiales siendo economías
+   por debajo de la mediana de su torneo.
+2. **Las selecciones de países más ricos llegan más lejos con mayor frecuencia.**
+   El cuartil más alto llegó a semifinales en el 22.3% de sus participaciones,
+   frente al 6.2% del cuartil más bajo. Sin embargo, la subida no es perfecta: el segundo cuartil (18.3%) supera al tercero (17.0%), así que la relación es una tendencia general y no una regla.
+3. **Costa Rica tuvo su mejor rendimiento para su tamaño en 1990**
+   (1.922 puntos por millón de habitantes), seguido muy de
+   cerca por 2014 (1.888, fase alcanzada:
+   cuartos de final).
+
+Estos resultados muestran **asociaciones, no causas**: los datos no prueban que el
+dinero haga ganar partidos.
+
+## Limitaciones
 
 Los dos recuentos económicos miden resultados distintos: ganar un torneo y alcanzar
 la fase de semifinales. La comparación por cuartiles describe una asociación entre
