@@ -79,3 +79,19 @@ Volver a correr el pipeline reemplaza los resultados. Los archivos generados en
 se pueden volver a generar desde el código.
 
 [Declaración de uso de IA](docs/declaracion_ia.md) · [Guion de la defensa](docs/demo.md)
+
+## Solución de problemas frecuentes
+
+| Problema | Solución |
+|---|---|
+| Error de dependencias | Ejecutar `python -m pip install -r requirements.txt`. |
+
+| Error en la base de datos | Reconstruir la base con `python -m src.crear_bd`. |
+
+| Error de conexión con la API | Verificar la conexión a Internet o utilizar los datos almacenados en caché. |
+
+| No aparecen los gráficos | Ejecutar `python -m src.pipeline` y revisar la carpeta `salidas/`. |
+
+| Errores en las pruebas | Ejecutar `python -m unittest discover -s tests -v` para identificar los problemas. |
+
+Esta sección facilita la instalación, ejecución y mantenimiento del proyecto.
